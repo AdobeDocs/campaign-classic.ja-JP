@@ -8,9 +8,9 @@ user-guide-description: Adobe Campaign Classic v7 に関する製品ドキュメ
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
+source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
 workflow-type: tm+mt
-source-wordcount: '1353'
+source-wordcount: '1350'
 ht-degree: 97%
 ---
 
@@ -388,7 +388,7 @@ ht-degree: 97%
     + [レポートへのアクセスの設定](reporting/using/configuring-access-to-the-report.md)
     + [レポートに対するアクション](reporting/using/actions-on-reports.md)
   + [キューブを使用したレポートの設計](reporting/using/ac-cubes.md)
-+ Adobe Experience Cloud との統合 {#integrating-with-adobe-experience-cloud}
++ [!DNL Adobe CX Enterprise]との統合 {#integrating-with-adobe-experience-cloud}
   + [Campaign 統合の基本を学ぶ](integrations/using/about-campaign-integrations.md)
   + [Adobe テクニカルアカウントの作成](integrations/using/oauth-technical-account.md)
   + Adobe Experience Cloud Triggers {#experience-triggers}
@@ -405,13 +405,13 @@ ht-degree: 97%
     + [Adobe Analytics Connector の基本を学ぶ](integrations/using/gs-aa.md)
     + [Adobe Analytics コネクタのプロビジョニング](integrations/using/adobe-analytics-provisioning.md)
   + オーディエンスの共有 {#audience-sharing}
-    + [&#x200B; [!DNL Adobe Experience Cloud] とのオーディエンスの共有](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
+    + [&#x200B; [!DNL Adobe CX Enterprise] とのオーディエンスの共有](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
     + [アドビへのリクエストの送信](integrations/using/submitting-request-to-adobe.md)
     + [&#x200B; [!DNL Adobe Campaign] での共有オーディエンス統合の設定](integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md)
     + {hide-from-toc}[トラブルシューティング](integrations/using/integrations-troubleshooting.md)
     + [オーディエンスのインポートとエクスポート](integrations/using/importing-and-exporting-audiences.md)
   + アセットの共有 {#asset-sharing}
-    + [&#x200B; [!DNL Adobe Experience Cloud] とのアセットの共有](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
+    + [&#x200B; [!DNL Adobe CX Enterprise] とのアセットの共有](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
     + [&#x200B; [!DNL Assets] へのアクセスの設定](integrations/using/configuring-access-to-assets.md)
     + [共有アセットの挿入](integrations/using/inserting-a-shared-asset.md)
   + Adobe Experience Manager {#adobe-experience-manager}

@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 5e2aa587f61d79eab6d356ea5f91bc4e0f1b24c6
+source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
 workflow-type: tm+mt
-source-wordcount: '1489'
+source-wordcount: '1488'
 ht-degree: 18%
 ---
 # Campaign Classicのビルトインパッケージのインストール{#installing-campaign-standard-packages}
@@ -223,12 +223,12 @@ ht-degree: 18%
   </tr> 
   <tr> 
    <td> Adobe Experience Cloud共有オーディエンス統合<br /> </td> 
-   <td> Adobe Experience Cloudのソリューションやアプリとオーディエンス/セグメントを交換および共有できます。 IMSが必要です。 <a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">詳細情報</a> <br /> </td> 
+   <td> Adobe CX Enterpriseのソリューションやアプリとオーディエンス/セグメントを交換および共有できます。 IMSが必要です。 <a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">詳細情報</a> <br /> </td> 
    <td> マーケティング <br /> </td> 
   </tr> 
   <tr> 
    <td> Adobe Experience Cloudとの統合<br /> </td> 
-   <td> 様々なAdobe Experience Cloud ソリューションからAdobe Campaignにオーディエンス/セグメントを読み込み、書き出すことができます。 オプション。 <a href="../../integrations/using/configuring-ims.md#installing-the-package">詳細情報</a> </td> 
+   <td> 様々なCX Enterprise ソリューションからAdobe Campaignにオーディエンス/セグメントをインポートおよびエクスポートできます。 オプション。 <a href="../../integrations/using/configuring-ims.md#installing-the-package">詳細情報</a> </td> 
    <td> マーケティング</td> 
   </tr> 
   <tr> 

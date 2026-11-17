@@ -40,10 +40,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
-workflow-type: ht
-source-wordcount: '202'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '196'
+ht-degree: 76%
 ---
 # Campaign コネクタ {#about-connectors}
 
@@ -57,8 +57,8 @@ Adobe Campaign には、外部アプリケーションとの通信、データ�
 
 また、Campaign を次のような他の複数のシステムと統合できます。
 
-* Adobe Experience Cloud ソリューション：Adobe Experience Manager、Adobe Target、Adobe Audience Manager、Experience Cloud トリガーなど。[詳細情報](../../integrations/using/about-campaign-integrations.md)
-* シングルサインオン（SSO）用の Adobe Identity Management System（IMS）：Campaign インスタンスに安全にアクセスし、他の Adobe Experience Cloud ソリューションと同じ Adobe ID を使用して Adobe Campaign に接続。 [詳細情報](../../integrations/using/about-adobe-id.md)。
+* [!DNL Adobe CX Enterprise]個のソリューション：Adobe Experience Manager、Adobe Target、Adobe Audience Manager、Experience Cloud トリガーなど[詳細情報](../../integrations/using/about-campaign-integrations.md)
+* Adobe Identity Management System （IMS） for Single-sign-on （SSO）。Campaign インスタンスへのアクセスを保護し、他の[!DNL CX Enterprise] ソリューションと同じAdobe IDでAdobe Campaignに接続します。 [詳細情報](../../integrations/using/about-adobe-id.md)。
 * LDAP ディレクトリ（アクセス管理を統合）。 [詳細情報](../../installation/using/connecting-through-ldap.md)。
 
 >[!NOTE]

@@ -1,6 +1,6 @@
 ---
-title: Campaign オペレーターの Adobe Identity Management System（IMS）への移行
-description: Campaign オペレーターの Adobe Identity Management System（IMS）への移行方法を説明します
+title: Campaign オペレーターの Adobe ID 管理システム（IMS）への移行
+description: Campaign オペレーターの Adobe ID 管理システム（IMS）への移行方法を説明します
 exl-id: f01948c7-b523-492d-a4e8-67f4adde5fc5
 TQID: 'https://experienceleague.adobe.com/drpNkA9cj7Prid--GixHMQ48CO7ZC9qqX4w5fnTiD88'
 product_v2:
@@ -25,20 +25,20 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4bc1e76d129c6a6aa15b7e3915232043bd6f4286
-workflow-type: ht
-source-wordcount: '676'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '673'
+ht-degree: 95%
 ---
-# Campaign オペレーターの Adobe Identity Management System（IMS）への移行 {#migrate-users-to-ims}
+# Campaign オペレーターの Adobe ID 管理システム（IMS）への移行 {#migrate-users-to-ims}
 
-セキュリティと認証プロセスを強化する取り組みの一環として、Adobe Campaign では、エンドユーザー認証モードをログイン/パスワードネイティブ認証から Adobe Identity Management System（IMS）に移行することを強くお勧めしています。 すべてのオペレーターは、[Adobe Identity Management System（IMS）](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}を実装して Campaign に接続する必要があります。
+セキュリティと認証プロセスを強化する取り組みの一環として、Adobe Campaign では、エンドユーザー認証モードをログイン/パスワードネイティブ認証から Adobe ID 管理システム（IMS）に移行することを強くお勧めしています。 すべてのオペレーターは、[Adobe ID 管理システム（IMS）](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}を実装して Campaign に接続する必要があります。
 
 この移行について詳しくは、[このページ](ac-ims.md)を参照してください。
 
 ## 変更点 {#move-to-ims-changes}
 
-Campaign Classic では、すべての標準ユーザーは、Adobe Identity Management System（IMS）により、Adobe ID を使用して Adobe Campaign クライアントコンソールに既に接続しています。 ただし、ユーザー名とパスワードでの接続は引き続き可能です。 これは、Campaign v8 以降では使用できなくなります。
+Campaign Classic では、すべての標準ユーザーは、Adobe ID 管理システム（IMS）により、Adobe ID を使用して Adobe Campaign クライアントコンソールに既に接続しています。 ただし、ユーザー名とパスワードでの接続は引き続き可能です。 これは、Campaign v8 以降では使用できなくなります。
 
 さらに、セキュリティと認証プロセスを強化する取り組みの一環として、Adobe Campaign クライアントアプリケーションは、IMS テクニカルアカウントトークンを使用して Campaign API を直接呼び出すようになりました。 テクニカルオペレーターの移行について詳しくは、[このページ](ims-migration.md)にある専用の記事を参照してください。
 
@@ -52,7 +52,7 @@ Campaign Classic では、すべての標準ユーザーは、Adobe Identity Man
 
 組織内のオペレーターが Campaign クライアントコンソールにログイン／パスワード（別名 ネイティブ認証）影響を受けるので、以下で説明するようにこれらのオペレーターを Adobe IMS に移行する必要があります。
 
-[Adobe Identity Management System（IMS）](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}への移行は環境のセキュリティを確保し、標準化するのに不可欠なセキュリティです。他の Adobe Experience Cloud ソリューションおよびアプリのほとんどは既に IMS に準拠しています。
+[Adobe Identity Management System （IMS） &#x200B;](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}への移行は、環境を安全で標準化するためのセキュリティ上の必須要素です。他の[!DNL Adobe CX Enterprise]のソリューションやアプリのほとんどは既にIMS上にあります。
 
 この変更は、Campaign Classic v7.4.1（および最新の [IMS 移行互換バージョン](ac-ims.md#ims-versions)）以降に適用され、Adobe Campaign v8 に移行するには&#x200B;**必須**&#x200B;となります。
 
@@ -87,4 +87,4 @@ Campaign Classic では、すべての標準ユーザーは、Adobe Identity Man
 >
 >* [Adobe Developer Console へのテクニカルユーザーの移行](ims-migration.md)
 >* [Adobe Campaign Classic v7 リリースノート](../../rn/using/latest-release.md)
->* [Adobe Identity Management System（IMS）とは](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}
+>* [Adobe ID 管理システム（IMS）とは](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}

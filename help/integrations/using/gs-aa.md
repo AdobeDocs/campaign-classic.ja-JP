@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '212'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '209'
+ht-degree: 91%
 ---
 # Adobe Campaign と Adobe Analytics の連携 {#adobe-analytics-connector-gs}
 
@@ -48,14 +48,14 @@ Adobe Analytics Connector を使用すると、Adobe Campaign と Adobe Analytic
 
 Adobe Campaign-Adobe Analytics コネクタの使用を開始する前に、次のガードレールと前提条件を考慮してください。
 
-* この統合には、Adobe Identity Management System（IMS）を使用して Campaign に接続する必要があります。 [詳細情報](../../integrations/using/about-adobe-id.md)。
+* この統合には、Adobe ID 管理システム（IMS）を使用して Campaign に接続する必要があります。 [詳細情報](../../integrations/using/about-adobe-id.md)。
 
 * Adobe Analytics Connector は、トランザクションメッセージ（Message Center）との互換性はありません。
 
 * 専用パッケージを使用して、web 分析コネクタアドオンをお使いの環境にインストールする必要があります。
 
   * ハイブリッド実装およびオンプレミス実装の場合は、この[ページ](adobe-analytics-provisioning.md)で説明されているプロビジョニング手順に必ず従ってください。
-  * Hoster ユーザーまたは Managed Cloud Services ユーザーとして、Campaign を Adobe Experience Cloud サービスおよびソリューションに接続するには、アドビにお問い合わせください。
+  * ホスターまたはManaged Cloud Services ユーザーとしてCampaignを[!DNL Adobe CX Enterprise]のサービスとソリューションに接続するには、Adobeにお問い合わせください。
 
 
 ## 設定と使用法 {#adobe-analytics-connector-usage}

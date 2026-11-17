@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '856'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '853'
+ht-degree: 98%
 ---
 # パイプラインの設定 {#configuring-pipeline}
 
@@ -60,7 +60,7 @@ ht-degree: 100%
 * 組織への開発者のアクセス
 * Adobe Analytics での有効なトリガー設定
 
-パイプラインは Adobe Experience Cloud でホストされるので、認証が必要です。 Adobe Developer プロジェクト経由でサポートされている認証を使用します。
+パイプラインが[!DNL Adobe CX Enterprise]でホストされているため、認証が必要です。 Adobe Developer プロジェクト経由でサポートされている認証を使用します。
 
 ## 手順 1：Adobe Developer プロジェクトを作成／更新 {#creating-adobe-io-project}
 

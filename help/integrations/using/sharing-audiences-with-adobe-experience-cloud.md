@@ -30,27 +30,27 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '247'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '229'
+ht-degree: 75%
 ---
-# オーディエンスを Adobe Experience Cloud と共有する {#sharing-audiences-with-adobe-experience-cloud}
+# [!DNL Adobe CX Enterprise]さんとオーディエンスを共有しています {#sharing-audiences-with-adobe-experience-cloud}
 
 
 >[!CAUTION]
 >
->オーディエンスを Adobe Experience Cloud ソリューションと共有するには、Adobe Identity Management システムを実装する必要があります。 [IMS の詳細を説明します](../../integrations/using/about-adobe-id.md)。
+>[!DNL CX Enterprise]個のソリューションとオーディエンスを共有するには、Adobe Identity Management Systemを実装する必要があります。 [IMS の詳細を説明します](../../integrations/using/about-adobe-id.md)。
 
-Adobe Campaign を使用すると、オーディエンスやセグメントを Adobe Experience Cloud サービスと共有できます。 次の 2 つのオプションを使用できます。
+Adobe Campaignを使用すると、オーディエンスとセグメントを[!DNL CX Enterprise] サービスと共有できます。 次の 2 つのオプションを使用できます。
 
 1. Adobe Experience Platform セグメントデータを Adobe Campaign に送信します。 この統合を実装するには、リアルタイム顧客データプラットフォーム（RTCDP）を Campaign に接続する必要があります。 [詳しくは、この節を参照してください](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=ja){target="_blank"}。
 
 1. **Adobe Campaign** を **Experience Cloud オーディエンス**&#x200B;または **Adobe Audience Manager** と統合します。 次のことが可能になります。
 
-   * 共有されたオーディエンスまたはセグメントを、他の Adobe Experience Cloud ソリューションから Adobe Campaign にインポートします。 オーディエンスは Adobe Campaign のリストを使用してインポートできます。
+   * 様々な[!DNL CX Enterprise] ソリューションからAdobe Campaignに共有オーディエンス/セグメントを読み込みます。 オーディエンスは Adobe Campaign のリストを使用してインポートできます。
 
-   * Adobe Experience Cloud 共有オーディエンスのフォームでリストをエクスポートします。 これらのオーディエンスは、お使いの他の Adobe Experience Cloud ソリューションで使用できます。 オーディエンスは、ワークフローでターゲティングした後、専用の&#x200B;**[!UICONTROL 共有オーディエンスの更新]**&#x200B;アクティビティを使用してエクスポートできます。
+   * [!DNL CX Enterprise]個の共有オーディエンスの形式でリストを書き出します。 これらのオーディエンスは、使用する様々な[!DNL CX Enterprise] ソリューションで使用できます。 オーディエンスは、ワークフローでターゲティングした後、専用の&#x200B;**[!UICONTROL 共有オーディエンスの更新]**&#x200B;アクティビティを使用してエクスポートできます。
 
 この統合では、2 つのタイプの Adobe Experience Cloud ID をサポートしています。
 

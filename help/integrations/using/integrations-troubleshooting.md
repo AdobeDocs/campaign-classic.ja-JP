@@ -42,10 +42,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbeb3bb6f89cd0b03d1fb4551496f96eda0cbf10
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 100%
+source-wordcount: '135'
+ht-degree: 91%
 ---
 # トラブルシューティング{#troubleshooting}
 
@@ -55,7 +55,7 @@ ht-degree: 100%
 
 * **外部アカウント**
 
-  **[!UICONTROL 管理／プラットフォーム／外部アカウント]**&#x200B;で、次の外部 SFTP アカウントが正しく設定されていることを確認します。 この SFTP サーバーは、担当のコンサルタントによって Adobe Experience Cloud で設定されているはずです。
+  **[!UICONTROL 管理／プラットフォーム／外部アカウント]**&#x200B;で、次の外部 SFTP アカウントが正しく設定されていることを確認します。 前述のSFTP サーバーは、コンサルタントによって[!DNL Adobe CX Enterprise]に設定されている必要があります。
 
   * **[!UICONTROL importSharedAudience]**：オーディエンスのインポート専用の SFTP アカウント。
   * **[!UICONTROL exportSharedAudience]**：オーディエンスのエクスポート専用の SFTP アカウント。

@@ -30,10 +30,10 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '648'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '642'
+ht-degree: 93%
 ---
 # オーディエンスのインポートおよびエクスポート{#importing-and-exporting-audiences}
 
@@ -48,7 +48,7 @@ ht-degree: 100%
 
    ![](assets/aam_import_audience.png)
 
-1. 表示されるウィンドウで、「**[!UICONTROL 共有オーディエンスを選択]**」をクリックして、他の Adobe Experience Cloud ソリューションから使用可能な共有オーディエンスおよびセグメントに移動します。
+1. 開いたウィンドウで、**[!UICONTROL 共有オーディエンスを選択]**&#x200B;をクリックして、他の[!DNL Adobe CX Enterprise] ソリューションから利用可能な共有オーディエンス/セグメントのリストに移動します。
 1. オーディエンスを選択し、確定します。 オーディエンスの情報は自動的に追加されます。
 
    共有オーディエンスをインポートするには、Admin Console で&#x200B;**[!UICONTROL オーディエンスライブラリ]**&#x200B;製品を割り当てられた、Audience Manager の管理者である必要があります。 詳しくは、[Admin Console のドキュメント](https://helpx.adobe.com/jp/enterprise/managing/user-guide.html)を参照してください。
@@ -99,7 +99,7 @@ Audience Manager からセグメントを直接インポートする場合は、
 
 オーディエンスがエクスポートされます。 オーディエンス保存アクティビティには、アウトバンドトランジションが 2 種類あります。 主なトランジションは、エクスポートに成功した受信者を含みます。 追加トランジションは、訪問者 ID または宣言済み ID でマッピングできなかった受信者を含みます。
 
-ソリューション間の同期には 24～36 時間かかります。 同期が終了すると、新しいオーディエンスを検索できるようになり、そのオーディエンスを他の Adobe Experience Cloud ソリューションで再利用することができます。 Adobe Campaign の共有オーディエンスを使用する方法について詳しくは、この[ドキュメント](https://experienceleague.adobe.com/ja/docs/core-services/interface/services/audiences/create){target="_blank"}を参照してください。
+ソリューション間の同期には 24～36 時間かかります。 この期間が終了すると、新しいオーディエンスを検索して、他の[!DNL CX Enterprise]のソリューションで再利用できるようになります。 Adobe Campaign の共有オーディエンスを使用する方法について詳しくは、この[ドキュメント](https://experienceleague.adobe.com/ja/docs/core-services/interface/services/audiences/create){target="_blank"}を参照してください。
 
 >[!NOTE]
 >

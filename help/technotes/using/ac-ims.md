@@ -37,7 +37,7 @@ ht-degree: 93%
 
 ## 移行手順 {#ims-steps}
 
-[Adobe Identity Management System （IMS） ](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}への移行は、環境を安全で標準化するためのセキュリティ上の必須要素です。他の[!DNL Adobe CX Enterprise]のソリューションやアプリのほとんどは既にIMS上にあります。
+[Adobe Identity Management System （IMS） &#x200B;](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}への移行は、環境を安全で標準化するためのセキュリティ上の必須要素です。他の[!DNL Adobe CX Enterprise]のソリューションやアプリのほとんどは既にIMS上にあります。
 
 アドビでは、この移行作業をサポートしています。 詳細なコンテキストと段階的なガイドラインについては、以下の記事を参照してください。
 

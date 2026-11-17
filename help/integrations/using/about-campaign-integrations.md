@@ -48,13 +48,13 @@ ht-degree: 64%
 
 [!DNL Adobe CX Enterprise]は、共通のデータ プラットフォーム上に構築されたクラス最高の統合ソリューションの包括的なセットであり、強力なソリューションとアプリの共通セットを備えています。
 
-Adobe Campaignと[!DNL CX Enterprise] ソリューション間で利用できる機能統合について詳しくは、[このページ ](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/integrations){_blank}を参照してください。
+Adobe Campaignと[!DNL CX Enterprise] ソリューション間で利用できる機能統合について詳しくは、[このページ &#x200B;](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/integrations){_blank}を参照してください。
 
 Adobe Campaign と統合できるアドビのソリューションとアプリサービスの完全なリスト、および関連ドキュメントについては、[この節](#experience-cloud-integrations)を参照してください。
 
 >[!NOTE]
 >
->Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 Campaignとソリューションの接続について詳しくは、[Campaign v8 ドキュメント ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/integration){target=_blank}を参照してください。
+>Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 Campaignとソリューションの接続について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/integration){target=_blank}を参照してください。
 >
 >[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/integration){target="_blank"}
 
@@ -67,7 +67,7 @@ Adobe Campaign と統合できるアドビのソリューションとアプリ�
 
 複数のソリューションを[!DNL CX Enterprise]にリンクできます。 **組織**&#x200B;は、管理者がグループとユーザーを設定し、[!DNL CX Enterprise]のシングルサインオン （SSO）を制御できるようにする顧客エンティティです。 組織は、すべての[!DNL CX Enterprise]製品とソリューションにまたがるログイン会社のような役割を果たします。 ほとんどの場合、組織は勤務先の会社名です。 ただし、1 つの会社が多くの組織を持つことができます。
 
-組織管理と[!DNL CX Enterprise] アカウントのリンクについて詳しくは、[Adobe Experience Cloud ヘルプポータル ](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/organizations){_blank}を参照してください。
+組織管理と[!DNL CX Enterprise] アカウントのリンクについて詳しくは、[Adobe Experience Cloud ヘルプポータル &#x200B;](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/organizations){_blank}を参照してください。
 
 ## ID と Cookie の管理 {#id-and-cookies}
 

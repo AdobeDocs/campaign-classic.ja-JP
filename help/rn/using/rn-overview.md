@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: e737155048b50f18207ab7d2f3dfd4a4b0d48557
 workflow-type: tm+mt
 source-wordcount: '1202'
 ht-degree: 98%
@@ -81,7 +81,7 @@ Adobe Campaign の&#x200B;**最新の安定したビルドを実行**&#x200B;す
 
 ホステッド環境のお客様はアクションを起こすことなく、最新の安定したビルドのアップグレードのメリットが自動的に得られます。 詳しくは、[年次アップグレードの節](#yearly-upgrade)を参照してください。 古いビルドから移行する場合は、まずこのビルドにアップグレードすることをお勧めします。
 
-## ホットフィックス {#hotflixes}
+## ホットフィックス {#hotfixes}
 
 例外的なケースでは、標準リリースで修正が提供される前に問題に対処するため、アドビはお客様固有のホットフィックスを提供する場合があります。 ホットフィックスのリクエストはケースバイケースで評価され、標準のリリースサイクルには含まれません。
 

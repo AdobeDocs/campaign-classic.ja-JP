@@ -44,11 +44,11 @@ ht-degree: 39%
 ---
 # その他のv7統合の詳細 {#other-v7-specificities}
 
-Campaign v7およびv8では、次の統合が一般的です。 これらのドキュメントは、[Campaign v8 ドキュメント ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/integration){target="_blank"}に記載されています。 このページでは、オンプレミスおよびハイブリッドのデプロイメントにのみ適用される内容について説明します。
+Campaign v7およびv8では、次の統合が一般的です。 これらのドキュメントは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/integration){target="_blank"}に記載されています。 このページでは、オンプレミスおよびハイブリッドのデプロイメントにのみ適用される内容について説明します。
 
 ## Adobe Experience Cloudトリガー {#triggers}
 
-この機能の使用方法について詳しくは、[Campaign v8 ドキュメント ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}を参照してください。
+この機能の使用方法について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}を参照してください。
 
 オンプレミスおよびハイブリッドのデプロイメントの詳細は次のとおりです。
 
@@ -69,15 +69,15 @@ Campaign v7およびv8では、次の統合が一般的です。 これらのド
 
 ## Adobe Experience Manager {#aem}
 
-この機能の使用方法について詳しくは、[Campaign v8 ドキュメント ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}を参照してください。
+この機能の使用方法について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}を参照してください。
 
 オンプレミスおよびハイブリッドのデプロイメントの詳細は次のとおりです。
 
-AEM専用のセキュリティゾーンを作成することを強くお勧めします。 詳しくは、[ インストールガイド ](../../installation/using/security-zones.md)を参照してください。 Adobe Experience Managerがログインとパスワードを使用してAdobe Campaignに接続できるようにするには、**serverConf.xml**&#x200B;設定ファイルを開き、選択したセキュリティゾーンの&#x200B;**allowUserPassword**&#x200B;属性にアクセスし、**true**&#x200B;に設定します。
+AEM専用のセキュリティゾーンを作成することを強くお勧めします。 詳しくは、[&#x200B; インストールガイド &#x200B;](../../installation/using/security-zones.md)を参照してください。 Adobe Experience Managerがログインとパスワードを使用してAdobe Campaignに接続できるようにするには、**serverConf.xml**&#x200B;設定ファイルを開き、選択したセキュリティゾーンの&#x200B;**allowUserPassword**&#x200B;属性にアクセスし、**true**&#x200B;に設定します。
 
 ## Assets {#assets}
 
-この機能の使用方法について詳しくは、[Campaign v8 ドキュメント ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}を参照してください。
+この機能の使用方法について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}を参照してください。
 
 オンプレミスおよびハイブリッドのデプロイメントの詳細は次のとおりです。
 
@@ -97,7 +97,7 @@ Adobe Experience Cloud から共有されるアセットは、メールやラン
 
      ![](assets/dam_insert_image_standard.png)
 
-   * [詳細編集モード ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} （Campaign v8 ドキュメント） （DCE）を使用している場合は、画像ブロックに移動し、コンテキストメニューから「**[!UICONTROL 共有アセットを選択]**」を選択します。
+   * [詳細編集モード &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} （Campaign v8 ドキュメント） （DCE）を使用している場合は、画像ブロックに移動し、コンテキストメニューから「**[!UICONTROL 共有アセットを選択]**」を選択します。
 
      ![](assets/dam_insert_image_dce.png)
 
@@ -113,11 +113,11 @@ Adobe Experience Cloud から共有されるアセットは、メールやラン
 
 >[!NOTE]
 >
->Adobe Target との統合を使用している場合、共有画像をデフォルト画像として使用できます。 [このページ ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-at){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
+>Adobe Target との統合を使用している場合、共有画像をデフォルト画像として使用できます。 [このページ &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-at){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
 
 ## Adobe Target {#target}
 
-この機能の使用方法について詳しくは、[Campaign v8 ドキュメント ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}を参照してください。
+この機能の使用方法について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}を参照してください。
 
 オンプレミスおよびハイブリッドのデプロイメントの詳細は次のとおりです。
 
@@ -148,7 +148,7 @@ Adobe Campaign でこの統合を設定するには、次の手順に従いま�
 
 ## オーディエンスの共有 {#audience-sharing}
 
-この機能の使用方法について詳しくは、[Campaign v8 ドキュメント ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}を参照してください。
+この機能の使用方法について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}を参照してください。
 
 オンプレミスおよびハイブリッドのデプロイメントの詳細は次のとおりです。
 

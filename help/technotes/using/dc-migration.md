@@ -41,8 +41,8 @@ topic_v2:
     internal-label: Security
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 100%
 ---
@@ -66,7 +66,7 @@ ht-degree: 100%
 * **MID／RT**：Adobe クラウドにホストされたメッセージ実行サーバー（MID はバッチキャンペーン用、RT はリアルタイム単一メッセージ用）
 * **年次アップグレードプログラム** - このプログラムは、セキュリティの向上、サポートの強化、メンテナンスと安定性の向上をもたらします。 また、今後のアップグレードが容易になり、Campaign の新機能を利用できるようになります。  [詳細情報](../../rn/using/rn-overview.md#yearly-upgrade)。
 * **AWS**：Amazon Web Services（Amazon パブリッククラウド）
-* **SFTP**：セキュアなファイル転送プロトコルです。 [詳細情報](../../platform/using/sftp-server-usage.md)。
+* **SFTP**：セキュアなファイル転送プロトコルです。 [詳細情報](../../platform/using/import-and-export-data.md)。
 
 
 >[!NOTE]
@@ -111,7 +111,7 @@ ht-degree: 100%
 
 この取り組みを開始するにあたり、この移行を必要とするアカウントは、タイムラインとドキュメントへのアクセス方法が記載された E メールをアドビから受け取ります。 これは、アカウントの移行がスケジュールされていることを示す通知です。
 
-移行を開始するには、[カスタマーケアの新しいサポートチケットを開きます](https://experienceleague.adobe.com/ja?support-solution=Campaign&lang=ja#support)。 件名として「AWS への移行」を使用します。
+移行を開始するには、[カスタマーケアの新しいサポートチケットを開きます](https://experienceleague.adobe.com/?support-solution=Campaign&lang=ja#support)。 件名として「AWS への移行」を使用します。
 
 ### この移行は必須ですか？
 

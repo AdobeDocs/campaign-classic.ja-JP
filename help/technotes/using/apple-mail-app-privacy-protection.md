@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2222'
-ht-degree: 98%
+source-wordcount: '2232'
+ht-degree: 97%
 ---
 # Apple のメールアプリにおけるメールプライバシー保護
 
@@ -172,7 +172,7 @@ Adobe Campaign データからインサイトを収集するには、標準レ�
 >
 >本番環境以外で、このパッケージをテストし、検証することを強くお勧めします。
 
-[サンプルパッケージ](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)をダウンロードしてインストールします。 [詳細情報](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} （Campaign v8 ドキュメント）。
+[サンプルパッケージ](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)をダウンロードしてインストールします。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} （Campaign v8 ドキュメント）。
 
 パッケージをインストールすると、インスタンスに標準テクニカルワークフローを含むフォルダーからワークフローにアクセスできます。
 
@@ -360,7 +360,7 @@ Adobe Campaign データからインサイトを収集するには、標準レ�
 
 * このデータは、Adobe Campaign によって期間限定で保持されます。 保持期間は、インスタンスの設定に応じて異なります。
 
-  インスタンスの設定を確認します。 [詳細情報](../../platform/using/privacy-management.md#data-retention)。
+  インスタンスの設定を確認します。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}。
 
 * Apple の最近の変更以外にも、トラッキングデータを使用して計り知れない価値を追加し、オーディエンスのエンゲージメントを推進できます。
 * Apple では、ネイティブのメールアプリとメールプライバシー保護機能にさらなる変更を行う可能性があります。

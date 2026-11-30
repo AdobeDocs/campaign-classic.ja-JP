@@ -8,9 +8,9 @@ user-guide-description: Adobe Campaign Classic v7 に関する製品ドキュメ
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 130c4ff598cebc007b35158b6f85310c3fc54609
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '1227'
+source-wordcount: '1217'
 ht-degree: 96%
 ---
 
@@ -34,11 +34,9 @@ ht-degree: 96%
     + [ビルドのアップグレード](platform/using/faq-build-upgrade.md)
   + プライバシー {#privacy}
     + [プライバシーと同意](platform/using/privacy-and-recommendations.md)
-    + [プライバシー管理](platform/using/privacy-management.md)
     + プライバシーリクエスト {#privacy-requests}
       + [プライバシーリクエストの作成と管理](platform/using/privacy-requests-ui.md)
       + [自動プライバシーリクエストプロセス](platform/using/privacy-requests-api.md)
-    + [個人情報の販売に対するオプトアウト](platform/using/privacy-requests-ccpa.md)
   + プロファイル管理 {#profile-management}
     + [プロファイルについて](platform/using/about-profiles.md)
     + [データの更新](platform/using/updating-data.md)
@@ -108,7 +106,7 @@ ht-degree: 96%
   + Campaign への接続{#connect-to-campaign}
     + [クライアントコンソールのインストール](installation/using/installing-the-client-console.md)
     + Adobe ID を使用した接続 {#connecting-via-an-adobe-id}
-      + [&#x200B; [!DNL Adobe ID] について](integrations/using/about-adobe-id.md)
+      + [ [!DNL Adobe ID] について](integrations/using/about-adobe-id.md)
       + [Adobe [!DNL IMS] の設定](integrations/using/configuring-ims.md)
       + [Adobe [!DNL IMS] の実装](integrations/using/implementing-ims.md)
       + [IMS のトラブルシューティング](integrations/using/ims-troubleshooting.md)
@@ -402,7 +400,7 @@ ht-degree: 96%
     + [Apple iOS のメールプライバシー保護](technotes/using/apple-mail-app-privacy-protection.md)
     + [iOS 証明書の更新](technotes/using/ios-certificate-update.md)
   + Adobe Managed Services への移行{#dc-migration}
-    + {hide-from-toc}[&#x200B; パブリッククラウドへの移行](technotes/using/dc-migration.md)
+    + {hide-from-toc}[ パブリッククラウドへの移行](technotes/using/dc-migration.md)
     + {hide-from-toc}[よくある質問（FAQ）](technotes/using/dc-migration-faq.md)
   + [GCM ベースの関数](technotes/using/gcm-functions.md)
 + [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ja)

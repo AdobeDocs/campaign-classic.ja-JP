@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '1813'
-ht-degree: 97%
+source-wordcount: '1846'
+ht-degree: 95%
 ---
 # 非推奨（廃止予定）および削除された機能 {#deprecated-and-removed-features}
 
@@ -129,7 +129,7 @@ Campaign Classic 機能の差し迫った削除／置換を伝達するため、
   <tr>
   <td>OAuth 認証（OAuth および JWT）<br></td>
   <td><p> トリガー統合認証（当初はパイプラインにアクセスするための OAuth 認証設定に基づいていた）が変更され、Adobe I/O に移動しました。この認証モードは、Campaign 20.3 リリースで非推奨となりました。<p>
-  <p>トリガー統合を使用している場合は、<a href="../../integrations/using/about-triggers.md#implement">このページ</a>で実装の適応方法を確認してください。</p> 
+  <p>トリガー統合を使用していた場合は、実装を適応させる方法について<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">このページ </a>で説明します（Campaign v8 ドキュメント）。</p> 
   <p>OAuth 認証の廃止予定について詳しくは、この<a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md">ページ</a>を参照してください。</p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>
@@ -143,7 +143,7 @@ Campaign Classic 機能の差し迫った削除／置換を伝達するため、
   </tr>
   <tr>
   <td>Demdex ドメイン<br></td>
-  <td><p> Campaign 21.1.3 リリース以降、Adobe CX Enterpriseへのオーディエンスの読み込みと書き出しに使用されるdemdex ドメインは使用できなくなりました。 <a href="../../integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md">詳細情報</a></p> 
+  <td><p> Campaign 21.1.3 リリース以降、Adobe CX Enterpriseへのオーディエンスの読み込みと書き出しに使用されるdemdex ドメインは使用できなくなりました。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">詳細情報</a>（Campaign v8 ドキュメント）</p> 
   </td>
   </tr>
    <tr> 

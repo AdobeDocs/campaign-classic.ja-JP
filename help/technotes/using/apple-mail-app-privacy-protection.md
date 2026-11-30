@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
-workflow-type: ht
-source-wordcount: '2191'
-ht-degree: 100%
+source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+workflow-type: tm+mt
+source-wordcount: '2222'
+ht-degree: 98%
 ---
 # Apple のメールアプリにおけるメールプライバシー保護
 
@@ -172,7 +172,7 @@ Adobe Campaign データからインサイトを収集するには、標準レ�
 >
 >本番環境以外で、このパッケージをテストし、検証することを強くお勧めします。
 
-[サンプルパッケージ](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)をダウンロードしてインストールします。 [詳細情報](../../platform/using/working-with-data-packages.md#importing-packages)。
+[サンプルパッケージ](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)をダウンロードしてインストールします。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} （Campaign v8 ドキュメント）。
 
 パッケージをインストールすると、インスタンスに標準テクニカルワークフローを含むフォルダーからワークフローにアクセスできます。
 
@@ -369,11 +369,11 @@ Adobe Campaign データからインサイトを収集するには、標準レ�
 
 #### トラッキングデータを保持する方法
 
-トラッキングデータを保存するには、Adobe Campaign から情報システムにエクスポートする必要があります。 [詳細情報](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/data/import){target="_blank"}（Campaign v8 ドキュメント）。
+トラッキングデータを保存するには、Adobe Campaign から情報システムにエクスポートする必要があります。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）。
 
 >[!IMPORTANT]
 >
->次の例は、デフォルトのプロファイルスキーマである、標準の `nms:Recipient` スキーマに焦点を当てています。 カスタムプロファイルに添付された追加のカスタムターゲットマッピングを使用する場合は、このエクスポート戦略をすべてのカスタムログテーブルに拡張することをお勧めします。 [詳細情報](../../configuration/using/target-mapping.md)。
+>次の例は、デフォルトのプロファイルスキーマである、標準の `nms:Recipient` スキーマに焦点を当てています。 カスタムプロファイルに添付された追加のカスタムターゲットマッピングを使用する場合は、このエクスポート戦略をすべてのカスタムログテーブルに拡張することをお勧めします。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}（Campaign v8 ドキュメント）。
 
 ##### 原則
 

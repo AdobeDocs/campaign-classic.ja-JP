@@ -8,10 +8,10 @@ user-guide-description: Adobe Campaign Classic v7 に関する製品ドキュメ
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 130c4ff598cebc007b35158b6f85310c3fc54609
 workflow-type: tm+mt
-source-wordcount: '1350'
-ht-degree: 97%
+source-wordcount: '1227'
+ht-degree: 96%
 ---
 
 # Adobe Campaign Classic v7 ドキュメント {#using}
@@ -42,16 +42,7 @@ ht-degree: 97%
   + プロファイル管理 {#profile-management}
     + [プロファイルについて](platform/using/about-profiles.md)
     + [データの更新](platform/using/updating-data.md)
-  + データのインポートとエクスポート {#importing-and-exporting-data}
-    + 一般的なインポートおよびエクスポートの作成 {#generic-imports-exports}
-      + [ジョブの実行の監視](platform/using/monitoring-jobs-execution.md)
-      + [一般的なインポートのサンプル](platform/using/import-operations-samples.md)
-    + データの暗号化と圧縮の管理 {#managing-data-encryption-compression}
-      + [処理前のファイルの解凍と復号化](platform/using/unzip-decrypt.md)
-      + [処理前のファイルの圧縮または暗号化](platform/using/zip-encrypt.md)
-    + ベストプラクティスとトラブルシューティング {#best-practices}
-      + [インポートとエクスポートのベストプラクティス](platform/using/import-export-best-practices.md)
-      + [SFTP サーバーのベストプラクティスとトラブルシューティング](platform/using/sftp-server-usage.md)
+  + [データのインポートとエクスポート](platform/using/import-and-export-data.md)
   + 権限 {#permissions}
     + [権限の基本を学ぶ](platform/using/access-management.md)
     + ネイティブ認証（レガシー） {#native}
@@ -117,7 +108,7 @@ ht-degree: 97%
   + Campaign への接続{#connect-to-campaign}
     + [クライアントコンソールのインストール](installation/using/installing-the-client-console.md)
     + Adobe ID を使用した接続 {#connecting-via-an-adobe-id}
-      + [&#x200B; [!DNL Adobe ID] について](integrations/using/about-adobe-id.md)
+      + [ [!DNL Adobe ID] について](integrations/using/about-adobe-id.md)
       + [Adobe [!DNL IMS] の設定](integrations/using/configuring-ims.md)
       + [Adobe [!DNL IMS] の実装](integrations/using/implementing-ims.md)
       + [IMS のトラブルシューティング](integrations/using/ims-troubleshooting.md)
@@ -269,14 +260,6 @@ ht-degree: 97%
     + [エクスプローラー階層の編集](configuration/using/edition.md)
   + カスタム受信者テーブルの使用 {#use-a-custom-recipient-table}
     + [カスタム受信者テーブルについて](configuration/using/about-custom-recipient-table.md)
-    + [スキーマの特性](configuration/using/schema-characteristics.md)
-    + [ターゲットマッピング](configuration/using/target-mapping.md)
-    + [インターフェイスの設定](configuration/using/configuring-the-interface.md)
-    + [シードアドレス](configuration/using/seed-addresses.md)
-    + [フィルターの作成](configuration/using/creating-filters.md)
-    + [ワークフローを使用したプロファイルリストの作成](configuration/using/creating-a-profile-list-with-a-workflow.md)
-    + [ワークフローの管理](configuration/using/managing-workflows.md)
-    + [レポートの管理](configuration/using/managing-reports.md)
   + Web トラッキングの設定 {#setting-up-web-tracking}
     + [Web トラッキングについて](configuration/using/about-web-tracking.md)
     + [Web トラッキングモード](configuration/using/web-tracking-mode.md)
@@ -391,12 +374,6 @@ ht-degree: 97%
 + [!DNL Adobe CX Enterprise]との統合 {#integrating-with-adobe-experience-cloud}
   + [Campaign 統合の基本を学ぶ](integrations/using/about-campaign-integrations.md)
   + [Adobe テクニカルアカウントの作成](integrations/using/oauth-technical-account.md)
-  + Adobe Experience Cloud Triggers {#experience-triggers}
-    + [&#x200B; [!DNL Experience Cloud Triggers] の操作](integrations/using/about-triggers.md)
-    + [パイプラインの設定](integrations/using/configuring-pipeline.md)
-    + [カスタム実装用のイベントの設定](integrations/using/events.md)
-    + [パイプラインの監視](integrations/using/pipeline-monitoring.md)
-    + [パイプラインのトラブルシューティング](integrations/using/pipeline-troubleshooting.md)
   + Adobe Experience Platform のソースと宛先 {#aep-sources-destinations}
     + [ソースと宛先の操作](integrations/using/get-started-sources-destinations.md)
     + [Campaign への Adobe Experience Platform オーディエンスの取り込み](integrations/using/ingest-aep-data.md)
@@ -404,20 +381,7 @@ ht-degree: 97%
   + Adobe Analytics Connector{#analytics-connector}
     + [Adobe Analytics Connector の基本を学ぶ](integrations/using/gs-aa.md)
     + [Adobe Analytics コネクタのプロビジョニング](integrations/using/adobe-analytics-provisioning.md)
-  + オーディエンスの共有 {#audience-sharing}
-    + [&#x200B; [!DNL Adobe CX Enterprise] とのオーディエンスの共有](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
-    + [アドビへのリクエストの送信](integrations/using/submitting-request-to-adobe.md)
-    + [&#x200B; [!DNL Adobe Campaign] での共有オーディエンス統合の設定](integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md)
-    + {hide-from-toc}[トラブルシューティング](integrations/using/integrations-troubleshooting.md)
-    + [オーディエンスのインポートとエクスポート](integrations/using/importing-and-exporting-audiences.md)
-  + アセットの共有 {#asset-sharing}
-    + [&#x200B; [!DNL Adobe CX Enterprise] とのアセットの共有](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
-    + [&#x200B; [!DNL Assets] へのアクセスの設定](integrations/using/configuring-access-to-assets.md)
-    + [共有アセットの挿入](integrations/using/inserting-a-shared-asset.md)
-  + Adobe Experience Manager {#adobe-experience-manager}
-    + [統合の設定](integrations/using/configuring-the-integration.md)
-  + Adobe Target {#adobe-target}
-    + [&#x200B; [!DNL Adobe Target] との統合の設定](integrations/using/configuring-the-integration-with-adobe-target.md)
+  + [その他のv7統合の詳細](integrations/using/other-v7-specificities.md)
 + ソーシャルメディアとの統合 {#integrating-with-social-media}
   + [ソーシャルマーケティングについて](social/using/about-social-marketing.md)
 + テクニカルノート {#technotes}
@@ -438,7 +402,7 @@ ht-degree: 97%
     + [Apple iOS のメールプライバシー保護](technotes/using/apple-mail-app-privacy-protection.md)
     + [iOS 証明書の更新](technotes/using/ios-certificate-update.md)
   + Adobe Managed Services への移行{#dc-migration}
-    + {hide-from-toc}[&#x200B; パブリッククラウドへの移行](technotes/using/dc-migration.md)
+    + {hide-from-toc}[ パブリッククラウドへの移行](technotes/using/dc-migration.md)
     + {hide-from-toc}[よくある質問（FAQ）](technotes/using/dc-migration-faq.md)
   + [GCM ベースの関数](technotes/using/gcm-functions.md)
 + [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ja)

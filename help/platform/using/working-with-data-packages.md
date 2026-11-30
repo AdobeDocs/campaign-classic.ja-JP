@@ -54,7 +54,7 @@ Adobe Campaign では、パッケージシステムを通じて、プラット�
 
 >[!NOTE]
 >
->Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 データパッケージの書き出し、読み込み、管理の方法と、それらを整理するためのベストプラクティスについては、[ データパッケージの操作](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/packages){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
+>Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 データパッケージの書き出し、読み込み、管理の方法と、それらを整理するためのベストプラクティスについては、[&#x200B; データパッケージの操作](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/packages){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
 >
 >[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/packages){target="_blank"}
 
@@ -64,4 +64,4 @@ Adobe Campaign では、パッケージシステムを通じて、プラット�
 
 インストールできるパッケージを確認するには、ライセンス契約を参照してください。
 
-組み込みパッケージについて詳しくは、[このページ ](../../installation/using/installing-campaign-standard-packages.md)を参照してください。
+組み込みパッケージについて詳しくは、[このページ &#x200B;](../../installation/using/installing-campaign-standard-packages.md)を参照してください。

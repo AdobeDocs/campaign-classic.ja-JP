@@ -48,33 +48,33 @@ Campaignでは、ファイルからデータベースにデータを読み込み
 
 ## Campaign v8 ドキュメントでの読み込みと書き出し {#v8-documentation}
 
-* [ データの読み込みと書き出し](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"} （Campaign v8 ドキュメント）：すべての読み込みと書き出しのページの概要。
+* [&#x200B; データの読み込みと書き出し](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"} （Campaign v8 ドキュメント）：すべての読み込みと書き出しのページの概要。
 * [読み込みと書き出しのアシスタントを使用](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} （Campaign v8 ドキュメント）：読み込みまたは書き出しの手順を手順ごとに設定し、フィールドをマッピングし、データを紐付けてエラーを処理します。
 * [例の読み込み](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-operations-samples){target="_blank"} （Campaign v8 ドキュメント）：受信者のリストの読み込み、新しいレコードの追加、データの更新、挿入、およびエンリッチを行う汎用例。
-* [ ジョブの実行を監視](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"} （Campaign v8 ドキュメント）：読み込みと書き出しのジョブを追跡し、ログと拒否を読み取り、ステータスを理解します。
-* [ ファイルの圧縮と暗号化](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} （Campaign v8 ドキュメント）：書き出したファイルをzip形式で暗号化し、読み込んだファイルを解凍して復号化します。
-* [SFTP サーバーのベストプラクティス ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} （Campaign v8 ドキュメント）: SFTP サーバーを安全に使用し、接続の問題をトラブルシューティングします。
-* [ インポートとエクスポートのベストプラクティス ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"} （Campaign v8 ドキュメント）：データの一貫性を維持し、一般的なエラーを回避します。
+* [&#x200B; ジョブの実行を監視](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"} （Campaign v8 ドキュメント）：読み込みと書き出しのジョブを追跡し、ログと拒否を読み取り、ステータスを理解します。
+* [&#x200B; ファイルの圧縮と暗号化](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} （Campaign v8 ドキュメント）：書き出したファイルをzip形式で暗号化し、読み込んだファイルを解凍して復号化します。
+* [SFTP サーバーのベストプラクティス &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} （Campaign v8 ドキュメント）: SFTP サーバーを安全に使用し、接続の問題をトラブルシューティングします。
+* [&#x200B; インポートとエクスポートのベストプラクティス &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"} （Campaign v8 ドキュメント）：データの一貫性を維持し、一般的なエラーを回避します。
 
 ## オンプレミスおよびハイブリッドのデプロイメント専用 {#on-premise-hybrid}
 
 ### 圧縮および暗号化ユーティリティのインストール {#install-utilities}
 
-Adobe Campaignのインストールがオンプレミスの場合は、使用するユーティリティ（GPGやGZIPなど）と、必要なキー（暗号化キー）をアプリケーションサーバーにインストールします。 次に、[ ファイルの圧縮と暗号化](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} （Campaign v8 ドキュメント）で説明されている手順に従います。
+Adobe Campaignのインストールがオンプレミスの場合は、使用するユーティリティ（GPGやGZIPなど）と、必要なキー（暗号化キー）をアプリケーションサーバーにインストールします。 次に、[&#x200B; ファイルの圧縮と暗号化](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} （Campaign v8 ドキュメント）で説明されている手順に従います。
 
 ### 前処理コマンドの設定 {#preprocessing-commands}
 
-ハイブリッドデプロイメントを使用している場合は、サーバー設定ファイル（serverConf.xml）から直接ファイルを展開または復号化するために使用される前処理コマンドを設定できます。 [ サーバー設定ファイル ](../../installation/using/the-server-configuration-file.md#preprocesscommand)で前処理コマンドを設定する方法を説明します。
+ハイブリッドデプロイメントを使用している場合は、サーバー設定ファイル（serverConf.xml）から直接ファイルを展開または復号化するために使用される前処理コマンドを設定できます。 [&#x200B; サーバー設定ファイル &#x200B;](../../installation/using/the-server-configuration-file.md#preprocesscommand)で前処理コマンドを設定する方法を説明します。
 
 ### 必要Campaign コントロールパネル構成 {#control-panel}
 
-GPG キーを管理するか、Campaign コントロールパネルを使用してSFTP サーバーストレージをモニターするには、[最新のGA ビルド ](../../rn/using/rn-overview.md)でインスタンスをアップグレードする必要があります。 バージョンを確認する方法については、[この節](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)を参照してください。
+GPG キーを管理するか、Campaign コントロールパネルを使用してSFTP サーバーストレージをモニターするには、[最新のGA ビルド &#x200B;](../../rn/using/rn-overview.md)でインスタンスをアップグレードする必要があります。 バージョンを確認する方法については、[この節](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)を参照してください。
 
 Campaign コントロールパネルで生成されたキーを使用してファイルを復号化するには、インスタンスもAWSでホストする必要があります。 インスタンスが AWS でホストされているかどうかを確認するには、[このページ](https://experienceleague.adobe.com/docs/control-panel/using/faq.html?lang=ja){target="_blank"}で詳しく説明されている手順に従ってください。
 
 ### 「ホスト名を解決できませんでした」エラーのトラブルシューティング {#resolve-host-name}
 
-「ホスト名を解決できませんでした」というエラーが発生してファイル転送が失敗した場合、セッションログと許可リストに加えるチェックについては、[SFTP サーバーのベストプラクティス ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} （Campaign v8 ドキュメント）を参照してください。 さらに、Adobe Campaign サーバーにアクセスできる場合は、次の点を確認してください。
+「ホスト名を解決できませんでした」というエラーが発生してファイル転送が失敗した場合、セッションログと許可リストに加えるチェックについては、[SFTP サーバーのベストプラクティス &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} （Campaign v8 ドキュメント）を参照してください。 さらに、Adobe Campaign サーバーにアクセスできる場合は、次の点を確認してください。
 
 1. サーバー名がローカル DNS サーバーに追加されているかどうかを確認します。
 1. はい場合は、Adobe Campaign サーバーで次のコマンドを実行して、IP アドレスを取得します。

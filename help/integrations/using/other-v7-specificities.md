@@ -97,7 +97,7 @@ Adobe Experience Cloud から共有されるアセットは、メールやラン
 
      ![](assets/dam_insert_image_standard.png)
 
-   * [詳細編集モード &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} （Campaign v8 ドキュメント） （DCE）を使用している場合は、画像ブロックに移動し、コンテキストメニューから「**[!UICONTROL 共有アセットを選択]**」を選択します。
+   * [詳細編集モード &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} （Campaign v8 ドキュメント） （DCE）を使用している場合は、画像ブロックに移動し、コンテキストメニューから「**[!UICONTROL 共有アセットを選択]**」を選択します。
 
      ![](assets/dam_insert_image_dce.png)
 
@@ -148,7 +148,7 @@ Adobe Campaign でこの統合を設定するには、次の手順に従いま�
 
 ## オーディエンスの共有 {#audience-sharing}
 
-この機能の使用方法について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}を参照してください。
+この機能の使用方法について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}を参照してください。
 
 オンプレミスおよびハイブリッドのデプロイメントの詳細は次のとおりです。
 

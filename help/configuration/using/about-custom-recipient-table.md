@@ -47,11 +47,11 @@ Adobe Campaignには、すぐに使用できる関数とプロセスがリンク
 >
 >Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 このページでは、カスタム受信者テーブルの使用方法を説明するページを一覧表示します。
 >
->[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## Campaign v8 ドキュメントのカスタム受信者テーブルの使用 {#v8-documentation}
 
-* [&#x200B; カスタム受信者テーブルを使用する](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} （Campaign v8 ドキュメント）：原則、利点、推奨事項、制限事項。
+* [&#x200B; カスタム受信者テーブルを使用する](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} （Campaign v8 ドキュメント）：原則、利点、推奨事項、制限事項。
 * [&#x200B; スキーマ特性](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} （Campaign v8 ドキュメント）：カスタム受信者テーブルに必要なスキーマ。
 * [&#x200B; ターゲットマッピング &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルとターゲットマッピングにリンクされたスキーマを作成します。
 * [&#x200B; インターフェイスの設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルを操作するようにコンソールを設定します。

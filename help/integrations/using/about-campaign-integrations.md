@@ -104,7 +104,7 @@ Adobe Experience Cloud Identity Service （ID サービス）は、[!DNL CX Ente
   </tr> 
   <tr> 
    <td> <strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> この統合を構成して、お使いのCX Enterprise ソリューションとアプリ間でオーディエンスを共有します。<br /> <p>Adobe Campaign と Adobe Audience Manager の統合について詳しくは、<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#audience-sharing"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+   <td> この統合を構成して、お使いのCX Enterprise ソリューションとアプリ間でオーディエンスを共有します。<br /> <p>Adobe Campaign と Adobe Audience Manager の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#audience-sharing"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Assets</strong><br /> </td> 

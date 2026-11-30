@@ -172,7 +172,7 @@ Adobe Campaign データからインサイトを収集するには、標準レ�
 >
 >本番環境以外で、このパッケージをテストし、検証することを強くお勧めします。
 
-[サンプルパッケージ](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)をダウンロードしてインストールします。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} （Campaign v8 ドキュメント）。
+[サンプルパッケージ](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)をダウンロードしてインストールします。 [詳細情報](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} （Campaign v8 ドキュメント）。
 
 パッケージをインストールすると、インスタンスに標準テクニカルワークフローを含むフォルダーからワークフローにアクセスできます。
 

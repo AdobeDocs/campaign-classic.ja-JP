@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
 source-wordcount: '3901'
 ht-degree: 3%
@@ -771,11 +771,11 @@ ht-degree: 3%
   </tr> 
   <tr> 
    <td> <span class="uicontrol">TNT_EdgeServer</span> <br /> </td> 
-   <td> 統合に使用されるAdobe Target サーバー。 このオプションは、デフォルトで選択されています。 この値は、Adobe Target Domain Serverに対応し、その後に/m2という値が続きます。 例：tt.omtrdc.net/m2.<br /> <a href="../../integrations/using/configuring-the-integration-with-adobe-target.md">この節</a>を参照してください。<br /> </td> 
+   <td> 統合に使用されるAdobe Target サーバー。 このオプションは、デフォルトで選択されています。 この値は、Adobe Target Domain Serverに対応し、その後に/m2という値が続きます。 例：tt.omtrdc.net/m2.<br /> <a href="../../integrations/using/other-v7-specificities.md#target">この節</a>を参照してください。<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">TNT_TenantName</span> <br /> </td> 
-   <td> Adobe Target組織名。 この値は、Adobe Target クライアントの名前に対応します。<br /> <a href="../../integrations/using/configuring-the-integration-with-adobe-target.md">この節</a>を参照してください。<br /> </td> 
+   <td> Adobe Target組織名。 この値は、Adobe Target クライアントの名前に対応します。<br /> <a href="../../integrations/using/other-v7-specificities.md#target">この節</a>を参照してください。<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">AAM_DataSourceId</span> <br /> </td> 

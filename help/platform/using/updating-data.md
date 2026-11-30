@@ -32,10 +32,10 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
-workflow-type: ht
-source-wordcount: '809'
-ht-degree: 100%
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+workflow-type: tm+mt
+source-wordcount: '811'
+ht-degree: 98%
 ---
 # データの更新{#updating-data}
 
@@ -118,7 +118,7 @@ ht-degree: 100%
 
    ![](assets/s_ncs_user_export_list_start.png)
 
-   エクスポートアシスタントの設定方法について詳しくは、[このセクション](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/data/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
+   エクスポートアシスタントの設定方法について詳しくは、[このセクション](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
 ## サービスの購読 {#subscribing-to-a-service}
 

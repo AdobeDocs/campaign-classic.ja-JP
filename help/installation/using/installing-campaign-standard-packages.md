@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 18%
+source-wordcount: '1503'
+ht-degree: 17%
 ---
 # Campaign Classicのビルトインパッケージのインストール{#installing-campaign-standard-packages}
 
@@ -223,7 +223,7 @@ ht-degree: 18%
   </tr> 
   <tr> 
    <td> Adobe Experience Cloud共有オーディエンス統合<br /> </td> 
-   <td> Adobe CX Enterpriseのソリューションやアプリとオーディエンス/セグメントを交換および共有できます。 IMSが必要です。 <a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">詳細情報</a> <br /> </td> 
+   <td> Adobe CX Enterpriseのソリューションやアプリとオーディエンス/セグメントを交換および共有できます。 IMSが必要です。 <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">詳細情報</a> （Campaign v8 ドキュメント） <br /> </td> 
    <td> マーケティング <br /> </td> 
   </tr> 
   <tr> 

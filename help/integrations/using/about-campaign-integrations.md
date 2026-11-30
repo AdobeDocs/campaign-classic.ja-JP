@@ -3,7 +3,6 @@ product: campaign
 title: Campaign 統合について
 description: アドビの各ソリューションが提供する様々な機能を Campaign と組み合わせることができます
 feature: Overview
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 audience: integrations
 content-type: reference
 level: Intermediate, Experienced
@@ -39,10 +38,10 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '794'
-ht-degree: 64%
+source-wordcount: '925'
+ht-degree: 58%
 ---
 # Adobe Campaign 統合の基本を学ぶ {#about-campaign-integrations}
 
@@ -81,7 +80,48 @@ Adobe Experience Cloud Identity Service （ID サービス）は、[!DNL CX Ente
 
 ## [!DNL CX Enterprise]統合 {#experience-cloud-integrations}
 
-次の表は、使用可能な[!DNL CX Enterprise]統合ドキュメントへのアクセスを示しています。
+次の表は、使用可能な[!DNL CX Enterprise]統合ドキュメントへのアクセスを提供します。
+
+### v7およびv8に共通の統合 {#v8-documentation}
+
+これらの統合は、Campaign v7およびv8に共通しています。 これらのドキュメントは、Campaign v8 ドキュメントにのみ記載されています。 オンプレミスおよびハイブリッドのデプロイメントにのみ適用される情報は、表にリンクされているページで利用できます。
+
+<table> 
+ <thead> 
+  <tr> 
+   <th> ソリューションとアプリ<br /> </th> 
+   <th> ユースケース<br /> </th> 
+  </tr> 
+ </thead> 
+ <tbody> 
+  <tr> 
+   <td> <strong>Adobe Experience Manager</strong><br /> </td> 
+   <td> Adobe Campaign データベースにマッピングされたメールコンテンツやフォームを <strong>Adobe Experience Manager</strong> で直接作成するには、この統合を設定します。<br /> <p>Adobe Campaign と Adobe Experience Manager の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#aem"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Adobe Target</strong><br /> </td> 
+   <td> Adobe Campaign で作成、送信されたメールが開封されたときに <strong>Adobe Target</strong> が動的に自動生成した画像を挿入するには、この統合を設定します。<br /> <p>Adobe Campaign と Adobe Target の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-at" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#target"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Adobe Audience Manager</strong><br /> </td> 
+   <td> この統合を構成して、お使いのCX Enterprise ソリューションとアプリ間でオーディエンスを共有します。<br /> <p>Adobe Campaign と Adobe Audience Manager の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#audience-sharing"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Assets</strong><br /> </td> 
+   <td> CX Enterprise ライブラリのアセットを、Adobe Campaignで作成されたメールやランディングページに挿入するには、この統合機能を設定します。<br /> <p>Adobe CampaignとAssetsの連携について<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">詳細情報</a>。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>AEM Assets</strong><br /> </td> 
+   <td> Adobe Campaign で作成したメールとランディングページに <strong>AEM Assets</strong> ライブラリからアセットを挿入するには、この統合を設定します。<br /> <p>Adobe Campaign と AEM Assets の統合について詳しくは、<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Experience Cloud Triggers</strong><br /> </td> 
+   <td> <strong>Adobe Experience Cloud Triggers</strong>と Adobe Campaign の統合を設定すると、web サイト上で Adobe Analytics によってトラッキングされている特定の動作に対する反応としてパーソナライズされたメールを送信できます。<br /> <p>Adobe Campaign と Experience Cloud Triggers の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#triggers"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+  </tr> 
+ </tbody> 
+</table>
+
+### V7統合 {#v7-documentation}
 
 <table> 
  <thead> 
@@ -98,30 +138,6 @@ Adobe Experience Cloud Identity Service （ID サービス）は、[!DNL CX Ente
   <tr> 
    <td> <strong>Adobe ID 管理システム（IMS）- Adobe ID</strong><br /> </td> 
    <td> 他のCX Enterprise ソリューションと同じAdobe IDを使用してAdobe Campaignに接続するようにAdobe IMSを構成します。<br /> CX Enterprise統合に関連する特定の機能を使用するには、Adobe IDを使用してログインする必要があります。<br /> <p>Adobe Campaign での Adobe ID の実装について詳しくは、<a href="../../integrations/using/about-adobe-id.md">こちら</a>を参照してください。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Adobe Experience Manager</strong><br /> </td> 
-   <td> Adobe Campaign データベースにマッピングされたメールコンテンツやフォームを <strong>Adobe Experience Manager</strong> で直接作成するには、この統合を設定します。<br /> <p>Adobe CampaignとAdobe Experience Managerの統合について<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">詳細情報</a> （Campaign v8 ドキュメント）を参照してください。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Adobe Target</strong><br /> </td> 
-   <td> Adobe Campaign で作成、送信されたメールが開封されたときに <strong>Adobe Target</strong> が動的に自動生成した画像を挿入するには、この統合を設定します。<br /> <p>Adobe CampaignとAdobe Targetの統合について<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/ac-at" target="_blank">詳細情報</a> （Campaign v8 ドキュメント）を参照してください。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td><strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> この統合を構成して、お使いのCX Enterprise ソリューションとアプリ間でオーディエンスを共有します。<br /> <p>Adobe Campaign と Adobe Audience Manager の統合について詳しくは、<a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">こちら</a>を参照してください。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Assets</strong><br /> </td> 
-   <td> CX Enterprise ライブラリのアセットを、Adobe Campaignで作成されたメールやランディングページに挿入するには、この統合機能を設定します。<br /> <p>Adobe Campaign と Assets の統合について詳しくは、<a href="../../integrations/using/configuring-access-to-assets.md#integrating-with-experience-cloud-assets">こちら</a>を参照してください。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> Adobe Campaign で作成したメールとランディングページに <strong>AEM Assets</strong> ライブラリからアセットを挿入するには、この統合を設定します。<br /> <p>Adobe Campaign と AEM Assets の統合について詳しくは、<a href="../../integrations/using/configuring-access-to-assets.md#integrating-with-aem-assets">こちら</a>を参照してください。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Experience Cloud Triggers</strong><br /> </td> 
-   <td> <strong>Adobe Experience Cloud Triggers</strong>と Adobe Campaign の統合を設定すると、web サイト上で Adobe Analytics によってトラッキングされている特定の動作に対する反応としてパーソナライズされたメールを送信できます。<br /> <p>Adobe Campaign と Experience Cloud Triggers の統合について詳しくは、<a href="about-triggers.md">こちら</a>を参照してください。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Adobe Analytics Connector</strong><br /> </td> 

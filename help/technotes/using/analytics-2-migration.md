@@ -17,7 +17,7 @@ feature_v2:
 subfeature_v2:
   - id: cbcf4d90-26be-46e2-b16a-aebc529dc41e
     internal-label: Analytics integration
-source-git-commit: 9c678f353d367115bc188da80f07e018c44e2612
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '925'
 ht-degree: 100%
@@ -50,7 +50,7 @@ Adobe Analytics 1.4 API は[提供が終了](https://developer.adobe.com/analyti
 1. Adobe Analytics 2.0 の変更点を含むビルドに [Campaign 環境をアップグレード](../../production/using/build-upgrade.md)します。 実行しているビルドは、[!UICONTROL ヘルプ／バージョン情報...] から確認できます（[Campaign バージョンの確認方法](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)を参照）。
 1. 次の手順はインスタンスによって異なるので、上記のユースケースのうち、どれがお使いのインスタンスに適用されるかを確認します。
 1. リマーケティングフローを使用する場合、[!UICONTROL webAnalyticsFindConverted] ワークフローには、Adobe Analytics 2.0 とデータを交換するための専用の SFTP チャネルが必要です。 これを次のように設定します。設定しない場合は、次の手順にスキップします。
-   1. 他の外部 SFTP 統合に適用するのと同じ [SFTP サーバーベストプラクティス](../../platform/using/sftp-server-usage.md)に従って、キーベースの認証を使用する SFTP サーバーをインスタンス用にプロビジョニングします。 アドビには、開始に役立つ[サンプル SFTP 設定スクリプト](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}が用意されています。
+   1. 他の外部 SFTP 統合に適用するのと同じ [SFTP サーバーベストプラクティス](../../platform/using/import-and-export-data.md)に従って、キーベースの認証を使用する SFTP サーバーをインスタンス用にプロビジョニングします。 アドビには、開始に役立つ[サンプル SFTP 設定スクリプト](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}が用意されています。
    1. 新しいビルドで配信されたスクリプトを実行して、そのサーバーの接続の詳細を Adobe Analytics に登録します。
 
       ```

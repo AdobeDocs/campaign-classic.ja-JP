@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: b465480b35e0fa38bee7a1760a05f984b46e9366
 workflow-type: tm+mt
-source-wordcount: '1328'
+source-wordcount: '1342'
 ht-degree: 4%
 ---
 # 環境の複製{#duplicating-environments}
@@ -121,7 +121,7 @@ pg_dump mydatabase > mydatabase.sql
 >
 >パッケージの書き出しで書き出す行数は1000行です。 オプションまたは外部アカウントの数が1000を超える場合は、いくつかの書き出しを実行する必要があります。
 > 
->詳しくは、[この節](../../platform/using/working-with-data-packages.md#exporting-packages)を参照してください。
+>詳しくは、[このセクション &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
 
 >[!NOTE]
 >

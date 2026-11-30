@@ -121,7 +121,7 @@ pg_dump mydatabase > mydatabase.sql
 >
 >パッケージの書き出しで書き出す行数は1000行です。 オプションまたは外部アカウントの数が1000を超える場合は、いくつかの書き出しを実行する必要があります。
 > 
->詳しくは、[このセクション &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
+>詳しくは、[このセクション &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
 
 >[!NOTE]
 >

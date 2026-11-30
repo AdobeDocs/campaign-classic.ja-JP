@@ -61,10 +61,10 @@ Adobe Campaign は、個人情報や機密データを含む膨大な量のデ�
 
 次のプライバシートピックは、Campaign v7およびv8に共通です。 これらは、Campaign v8 ドキュメントに記載されています。
 
-* [&#x200B; プライバシー管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}：規制（GDPR、CCPA、PDPA、LGPD、CASL、VCDPA、CPA）、アクセス権および忘れられる権利、同意管理、データ保持、および権利管理。
-* [個人データとペルソナ &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: データ管理者、データ処理者、データ主体の役割。
+* [&#x200B; プライバシー管理](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}：規制（GDPR、CCPA、PDPA、LGPD、CASL、VCDPA、CPA）、アクセス権および忘れられる権利、同意管理、データ保持、および権利管理。
+* [個人データとペルソナ &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: データ管理者、データ処理者、データ主体の役割。
 * [個人情報（CCPA）の販売のオプトアウト &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}：個人データの販売のオプトアウトを保存および追跡します。
-* [&#x200B; トラッキング機能](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}:Cookie、メッセージトラッキング、web トラッキング。
+* [&#x200B; トラッキング機能](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}:Cookie、メッセージトラッキング、web トラッキング。
 
 ## Campaign v7のプライバシー {#v7-documentation}
 

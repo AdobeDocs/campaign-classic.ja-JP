@@ -46,7 +46,7 @@ topic_v2:
 source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
 source-wordcount: '1846'
-ht-degree: 95%
+ht-degree: 98%
 ---
 # 非推奨（廃止予定）および削除された機能 {#deprecated-and-removed-features}
 
@@ -86,7 +86,7 @@ Campaign Classic 機能の差し迫った削除／置換を伝達するため、
 </tr>
 <tr>
  <td>Campaign（Neolane）レガシー SDK</td>
- <td><p>モバイルアプリケーション用 Campaign（Neolane）SDK は非推奨（廃止予定）になりました。 代わりに、データ収集 UI で Adobe Campaign 拡張機能を設定して、Adobe Experience Platform Mobile SDK を使用します。 Adobe Experience Platform Mobile SDKは、モバイルアプリでAdobe CX Enterprise ソリューションとサービスを強化するのに役立ちます。 SDK の設定はデータ収集 UI を通じて管理され、柔軟な設定と拡張可能なルールベースの統合を実現します。 モバイルアプリチャネルを設定する方法については、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/push/push-settings">Campaign v8 ドキュメント</a>を参照してください。</p>
+ <td><p>モバイルアプリケーション用 Campaign（Neolane）SDK は非推奨（廃止予定）になりました。 代わりに、データ収集 UI で Adobe Campaign 拡張機能を設定して、Adobe Experience Platform Mobile SDK を使用します。 Adobe Experience Platform Mobile SDK は、モバイルアプリで Adobe CX Enterprise のソリューションとサービスを強化するのに役立ちます。 SDK の設定はデータ収集 UI を通じて管理され、柔軟な設定と拡張可能なルールベースの統合を実現します。 モバイルアプリチャネルを設定する方法については、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/push/push-settings">Campaign v8 ドキュメント</a>を参照してください。</p>
 </td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@ Campaign Classic 機能の差し迫った削除／置換を伝達するため、
   </tr>
   <tr>
   <td>Demdex ドメイン<br></td>
-  <td><p> Campaign 21.1.3 リリース以降、Adobe CX Enterpriseへのオーディエンスの読み込みと書き出しに使用されるdemdex ドメインは使用できなくなりました。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">詳細情報</a>（Campaign v8 ドキュメント）</p> 
+  <td><p> Campaign 21.1.3 リリース以降、Adobe CX Enterprise へのオーディエンスのインポートおよびエクスポートに demdex ドメインを使用できなくなりました。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">詳細情報</a>（Campaign v8 ドキュメント）</p> 
   </td>
   </tr>
    <tr> 

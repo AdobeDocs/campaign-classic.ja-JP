@@ -61,14 +61,14 @@ Adobe Campaign は、個人情報や機密データを含む膨大な量のデ�
 
 次のプライバシートピックは、Campaign v7およびv8に共通です。 これらは、Campaign v8 ドキュメントに記載されています。
 
-* [&#x200B; プライバシー管理](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}：規制（GDPR、CCPA、PDPA、LGPD、CASL、VCDPA、CPA）、アクセス権および忘れられる権利、同意管理、データ保持、および権利管理。
-* [個人データとペルソナ &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: データ管理者、データ処理者、データ主体の役割。
-* [個人情報（CCPA）の販売のオプトアウト &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}：個人データの販売のオプトアウトを保存および追跡します。
-* [&#x200B; トラッキング機能](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}:Cookie、メッセージトラッキング、web トラッキング。
+* [ プライバシー管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}：規制（GDPR、CCPA、PDPA、LGPD、CASL、VCDPA、CPA）、アクセス権および忘れられる権利、同意管理、データ保持、および権利管理。
+* [個人データとペルソナ ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: データ管理者、データ処理者、データ主体の役割。
+* [個人情報（CCPA）の販売のオプトアウト ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}：個人データの販売のオプトアウトを保存および追跡します。
+* [ トラッキング機能](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}:Cookie、メッセージトラッキング、web トラッキング。
 
 ## Campaign v7のプライバシー {#v7-documentation}
 
 次のページは、Campaign Classic v7に固有です。
 
-* [&#x200B; プライバシーリクエストの作成と管理](privacy-requests-ui.md): アクセス要求と削除要求を作成し、Adobe Campaignでそれらを処理する方法を確認します。
-* [自動プライバシーリクエストプロセス &#x200B;](privacy-requests-api.md): APIを使用して自動プライバシーリクエストプロセスを設定します。
+* [ プライバシーリクエストの作成と管理](privacy-requests-ui.md): アクセス要求と削除要求を作成し、Adobe Campaignでそれらを処理する方法を確認します。
+* [自動プライバシーリクエストプロセス ](privacy-requests-api.md): APIを使用して自動プライバシーリクエストプロセスを設定します。

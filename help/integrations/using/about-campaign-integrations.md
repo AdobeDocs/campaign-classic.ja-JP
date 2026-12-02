@@ -104,15 +104,15 @@ Adobe Experience Cloud ID サービス（ID サービス）は、[!DNL CX Enterp
   </tr> 
   <tr> 
    <td> <strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> CX Enterprise ソリューションと使用するアプリとの間でオーディエンスを共有するには、この統合を設定します。 <br /> <p>Adobe Campaign と Adobe Audience Manager の統合について詳しくは、<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#audience-sharing"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+   <td> CX Enterprise ソリューションと使用するアプリとの間でオーディエンスを共有するには、この統合を設定します。 <br /> <p>Adobe Campaign と Adobe Audience Manager の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#audience-sharing"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Assets</strong><br /> </td> 
-   <td> Adobe Campaign で作成したメールとランディングページに CX Enterprise ライブラリからアセットを挿入するには、この統合を設定します。<br /> <p>Adobe CampaignとAssetsの連携について<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">詳細情報</a>。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+   <td> Adobe Campaign で作成したメールとランディングページに CX Enterprise ライブラリからアセットを挿入するには、この統合を設定します。<br /> <p>Adobe CampaignとAssetsの連携について<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">詳細情報</a>。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> Adobe Campaign で作成したメールとランディングページに <strong>AEM Assets</strong> ライブラリからアセットを挿入するには、この統合を設定します。<br /> <p>Adobe Campaign と AEM Assets の統合について詳しくは、<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+   <td> Adobe Campaign で作成したメールとランディングページに <strong>AEM Assets</strong> ライブラリからアセットを挿入するには、この統合を設定します。<br /> <p>Adobe Campaign と AEM Assets の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Experience Cloud Triggers</strong><br /> </td> 

@@ -20,9 +20,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
 source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '476'
-ht-degree: 93%
+ht-degree: 100%
 ---
 # Adobe ID 管理システム（IMS）への移行 {#migrate-to-ims}
 
@@ -37,7 +37,7 @@ ht-degree: 93%
 
 ## 移行手順 {#ims-steps}
 
-[Adobe Identity Management System （IMS） &#x200B;](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}への移行は、環境を安全で標準化するためのセキュリティ上の必須要素です。他の[!DNL Adobe CX Enterprise]のソリューションやアプリのほとんどは既にIMS上にあります。
+[Adobe Identity Management System（IMS）](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}への移行は環境のセキュリティを確保し、標準化するのに不可欠なセキュリティです。他の [!DNL Adobe CX Enterprise] ソリューションおよびアプリのほとんどは既に IMS に準拠しています。
 
 アドビでは、この移行作業をサポートしています。 詳細なコンテキストと段階的なガイドラインについては、以下の記事を参照してください。
 

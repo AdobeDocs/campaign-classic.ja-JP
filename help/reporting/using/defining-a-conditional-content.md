@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '294'
-ht-degree: 82%
+ht-degree: 100%
 ---
 # 条件付きコンテンツの定義{#defining-a-conditional-content}
 
@@ -49,7 +49,7 @@ ht-degree: 82%
 
 表示条件は、オペレーターの状況や、レポートページで選択または入力された項目によって異なる場合があります。
 
-ページ上の項目の条件付き表示を示す例については、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
+ページ上の項目の条件付き表示を示す例について詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
 次の例では、表示条件は言語に依存します。
 

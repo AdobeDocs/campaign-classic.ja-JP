@@ -50,7 +50,7 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 4ae19a379120bb39444c3e81392a7dbb0b6da3ba
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1844'
 ht-degree: 100%
 ---
@@ -366,7 +366,7 @@ Adobe Campaign では、SMS メッセージの送信時に 1 つまたは複数�
 
 >[!NOTE]
 >
->キーワードは大文字と小文字が区別されません。
+>キーワードは大文字と小文字を区別しません。
 
 キーワードごとにショートコードを指定します。これは、通常は配信の送信に使用する数字で、送信者名を表します。その後、購読者に送信するメッセージを入力します。
 

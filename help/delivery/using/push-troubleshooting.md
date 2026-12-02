@@ -41,9 +41,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 source-git-commit: fbeb3bb6f89cd0b03d1fb4551496f96eda0cbf10
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '123'
-ht-degree: 84%
+ht-degree: 100%
 ---
 # トラブルシューティング{#troubleshooting}
 
@@ -60,4 +60,4 @@ HTTP/2 コネクタ：次のサーバーとの間での通信を許可する必�
 
 >[!NOTE]
 >
->2つのコネクタについて詳しくは、[Adobe Campaignでのモバイルアプリケーションの設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/push/push-settings){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
+>2 つのコネクタについて詳しくは、[Adobe Campaign でのモバイルアプリケーションの設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/push/push-settings){target="_blank"}（Campaign v8 ドキュメント）を参照してください。

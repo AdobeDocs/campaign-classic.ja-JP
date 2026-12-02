@@ -31,9 +31,9 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '470'
-ht-degree: 93%
+ht-degree: 100%
 ---
 # レポートのプロパティ{#properties-of-the-report}
 
@@ -86,7 +86,7 @@ ht-degree: 93%
 
 >[!NOTE]
 >
->Campaignでのweb ページのローカライゼーションについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
+>Campaign での web ページのローカライゼーションについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
 ## HTML レンダリングのパーソナライズ {#personalizing-html-rendering}
 

@@ -36,9 +36,9 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: 8d0251fca564105652db7015893d93c5429e0c43
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1645'
-ht-degree: 98%
+ht-degree: 100%
 ---
 # 最新リリース {#latest-release}
 
@@ -50,7 +50,7 @@ ht-degree: 98%
 
 [!BADGE 一般公開（GA）]{type=Positive url="https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/rn-overview.html?lang=ja#rn-statuses" tooltip="一般公開（GA）"}
 
-_2026年11月18日_
+_2026年11月18日（PT）_
 
 #### セキュリティの強化 {#security-7-4-5-9421}
 
@@ -79,7 +79,7 @@ _2026年10月15日（PT）_
 
 [!BADGE 一般公開（GA）]{type=Positive url="https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/rn-overview.html?lang=ja#rn-statuses" tooltip="一般公開（GA）"}
 
-_2026年11月18日_
+_2026年11月18日（PT）_
 
 #### セキュリティの強化 {#security-7-4-4-9404}
 

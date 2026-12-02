@@ -40,7 +40,7 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '915'
 ht-degree: 100%
 ---
@@ -190,7 +190,7 @@ Adobe Campaign 経由で送信した SMS メッセージに対し、購読者か
 
 1. 完成したら、ファイルを **smsAutoReply.xml** という名前で保存します。
 
-   Linux ではファイル名の大文字と小文字が区別される点に注意してください。
+   Linux ではファイル名の大文字と小文字を区別する点に注意してください。
 
 1. このファイルを、Adobe Campaign の **conf** ディレクトリ内の、web サーバーと同じ場所にコピーします。
 

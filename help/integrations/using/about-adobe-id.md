@@ -35,9 +35,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '192'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Adobe ID について {#about-adobe-id}
 
@@ -45,7 +45,7 @@ Adobe ID 管理システム（IMS）は、管理者がアプリケーション�
 
 Campaign ユーザーは、[ネイティブのユーザー／パスワード認証](../../platform/using/access-management-operators.md)の代わりに、Adobe ID を使用して Adobe Campaign コンソールに接続できます。 この実装には、次のメリットがあります。
 
-* 同じIDを、すべての[!DNL Adobe CX Enterprise] ソリューションで使用できます。
+* [!DNL Adobe CX Enterprise] のすべてのソリューションに同じ ID を使用できます。
 * Adobe Campaign を様々な統合で使用する場合にも、接続は保持されます。
 * ネイティブのログイン／パスワードより安全なパスワード管理ポリシーです。
 * Federated ID アカウント（外部の ID プロバイダー）の使用。

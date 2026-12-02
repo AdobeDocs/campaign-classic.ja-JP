@@ -45,17 +45,17 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '336'
-ht-degree: 82%
+ht-degree: 100%
 ---
 # インボックスレンダリング{#inbox-rendering}
 
-Adobe Campaignは、[Litmus](https://litmus.com/email-testing) web ベースの電子メールテストソリューションを活用して、電子メールのレンダリングをキャプチャし、専用のレポートで利用できるようにします。
+Adobe Campaign では、[Litmus](https://litmus.com/email-testing) の web ベースのメールテストソリューションを活用して、メールレンダリングをキャプチャし、専用のレポートで使用できるようにします。
 
 >[!NOTE]
 >
->Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 受信トレイのレンダリングについて詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target=_blank}を参照してください。
+>Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 インボックスレンダリングについて詳しくは、[Campaign v8 ドキュメント](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target=_blank}を参照してください。
 >
 >[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target="_blank"}
 

@@ -11,7 +11,7 @@ nudge: false
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '1217'
-ht-degree: 96%
+ht-degree: 99%
 ---
 
 # Adobe Campaign Classic v7 ドキュメント {#using}
@@ -154,13 +154,13 @@ ht-degree: 96%
 + 運用と監視 {#monitoring-campaign-classic}
   + はじめに {#introduction}
     + [前書き](production/using/foreword.md)
-    + [アーキテクチャとオープン ポート](production/using/architecture-and-open-ports.md)
+    + [アーキテクチャと開いているポート](production/using/architecture-and-open-ports.md)
     + [監視のガイドライン](production/using/monitoring-guidelines.md)
   + 本番の手順 {#production-procedures}
     + [設定の原則](production/using/configuration-principle.md)
     + [動作の原則](production/using/operating-principle.md)
     + [管理](production/using/administration.md)
-    + [Syslogd ポートとセキュリティ ゾーン](production/using/syslogd-port-and-security-zones.md)
+    + [Syslogd ポートとセキュリティゾーン](production/using/syslogd-port-and-security-zones.md)
     + [ログファイル](production/using/log-files.md)
     + [プロセスの監視](production/using/monitoring-processes.md)
     + [通常のコマンド](production/using/usual-commands.md)
@@ -170,7 +170,7 @@ ht-degree: 96%
     + [環境の複製](production/using/duplicating-environments.md)
     + [データベースクリーンアップのワークフロー](production/using/database-cleanup-workflow.md)
   + Adobe Campaign の更新 {#updating-adobe-campaign}
-    + [Campaignの更新について](production/using/introduction.md)
+    + [Campaign の更新について](production/using/introduction.md)
     + [ビルドアップグレードの実行](production/using/build-upgrade.md)
     + [アップグレード手順（オンプレミス）](production/using/upgrading.md)
     + [Unicode への切り替え](production/using/switching-to-unicode.md)
@@ -369,7 +369,7 @@ ht-degree: 96%
     + [レポートへのアクセスの設定](reporting/using/configuring-access-to-the-report.md)
     + [レポートに対するアクション](reporting/using/actions-on-reports.md)
   + [キューブを使用したレポートの設計](reporting/using/ac-cubes.md)
-+ [!DNL Adobe CX Enterprise]との統合 {#integrating-with-adobe-experience-cloud}
++ [!DNL Adobe CX Enterprise] との統合 {#integrating-with-adobe-experience-cloud}
   + [Campaign 統合の基本を学ぶ](integrations/using/about-campaign-integrations.md)
   + [Adobe テクニカルアカウントの作成](integrations/using/oauth-technical-account.md)
   + Adobe Experience Platform のソースと宛先 {#aep-sources-destinations}
@@ -400,7 +400,7 @@ ht-degree: 96%
     + [Apple iOS のメールプライバシー保護](technotes/using/apple-mail-app-privacy-protection.md)
     + [iOS 証明書の更新](technotes/using/ios-certificate-update.md)
   + Adobe Managed Services への移行{#dc-migration}
-    + {hide-from-toc}[&#x200B; パブリッククラウドへの移行](technotes/using/dc-migration.md)
+    + {hide-from-toc}[パブリッククラウドへの移行](technotes/using/dc-migration.md)
     + {hide-from-toc}[よくある質問（FAQ）](technotes/using/dc-migration-faq.md)
   + [GCM ベースの関数](technotes/using/gcm-functions.md)
 + [Campaign コントロールパネル](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=ja)

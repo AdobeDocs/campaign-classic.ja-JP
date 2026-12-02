@@ -33,11 +33,11 @@ topic_v2:
 source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '934'
-ht-degree: 40%
+ht-degree: 97%
 ---
 # Campaign Classic v7 ドキュメント {#campaign-classic-documentation}
 
-このドキュメントでは、**オンプレミスおよびハイブリッド**&#x200B;のデプロイメント（インストール、設定、アップグレード、操作、v7に固有の機能）に関するCampaign Classic v7について説明します。 インスタンスがAdobe（Managed Cloud Services）によってホストされている場合は、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/campaign-home){target="_blank"}を参照してください。 Campaign v8のドキュメントが同じ方法で作成したコンテンツは、ここでは複製されなくなりました。[v7からv8](#from-v7-to-v8)を参照してください。
+このドキュメントでは、**オンプレミスおよびハイブリッドデプロイメント**&#x200B;に関する Campaign Classic v7（インストール、設定、アップグレード、操作、v7 固有の機能）について説明します。 インスタンスが Adobe（Managed Cloud Services）によってホストされている場合は、[Campaign v8 ドキュメント](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/campaign-home){target="_blank"}を参照してください。 Campaign v8 で同じ方法で文書化されているコンテンツは、ここでは重複されなくなりました。[v7 から v8 へ](#from-v7-to-v8)を参照してください。
 
 <!--![](platform/using/assets/do-not-localize/banner_acc_doc.jpg) -->
 
@@ -48,9 +48,9 @@ Adobe Campaign Classic v7 製品およびドキュメントの最新の機能強
 >[!BEGINTABS]
 
 
->[!TAB 2026年10月リリースが公開されています！]
+>[!TAB 2026年10月リリースが公開されました。]
 
-Campaign Classic v7.4.5 - 26年10月ビルド （ビルド 9420）では、Analytics外部アカウントの修正、パーソナライゼーションの保留状態に留まる配信、サーバーCPUの使用状況、断続的なデータモデルの更新エラー、配信の作成におけるスパムチェックエラー、繰り返し発生するソフトバウンスの強制隔離が行われます。
+Campaign Classic v7.4.5 - 2026年10月ビルド（ビルド9420）では、Analytics 外部アカウント、パーソナライゼーションの保留ステータスでスタックする配信、サーバーの CPU 使用状況、断続的なデータモデルの更新エラー、配信作成時のスパムチェックエラー、繰り返し発生するソフトバウンスの強制隔離に対する修正が行われています。
 
 [![画像](assets/do-not-localize/learn-more-button.svg)](rn/using/latest-release.md)
 
@@ -99,33 +99,33 @@ Campaign Classic v7.4.5 - 26年10月ビルド （ビルド 9420）では、Analy
     <td>
       <img src="assets/do-not-localize/icon-configure.svg" width="35px">
       <br/>
-      <strong>管理者</strong><br/><a href="production/using/architecture-and-open-ports.md"> アーキテクチャの原則</a> - <a href="production/using/syslogd-port-and-security-zones.md">Campaignの設定</a> - <a href="platform/using/launching-adobe-campaign.md">Campaignへの接続</a> - <a href="installation/using/external-accounts.md">外部システムへの接続</a> - <a href="platform/using/access-management.md">権限</a> - <a href="platform/using/privacy-management.md"> プライバシーと同意</a> - <a href="production/using/build-upgrade.md"> ビルド アップグレードの実行</a> - <a href="delivery/using/about-deliverability.md">配信品質</a>
+      <strong>管理者</strong><br/><a href="production/using/architecture-and-open-ports.md">アーキテクチャの原則</a> - <a href="production/using/syslogd-port-and-security-zones.md">Campaign の設定</a> - <a href="platform/using/launching-adobe-campaign.md">Campaign への接続</a> - <a href="installation/using/external-accounts.md">外部システムへの接続</a> - <a href="platform/using/access-management.md">権限</a> - <a href="platform/using/privacy-management.md">プライバシーと同意</a> - <a href="production/using/build-upgrade.md">ビルドアップグレードの実行</a> - <a href="delivery/using/about-deliverability.md">配信品質</a>
     </td>
     <td>
       <img src="assets/do-not-localize/icon-send.svg" width="35px">
       <br/>
-      <strong> マーケター</strong><br/><a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/campaign-ui" target="_blank"> ユーザーインターフェイス </a> （Campaign v8 ドキュメント） - <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import" target="_blank"> データのインポートとエクスポート </a> （Campaign v8 ドキュメント） - <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank"> リストの作成</a> （Campaign v8 ドキュメント） - <a href="delivery/using/about-services-and-subscriptions.md"> サービスとサブスクリプション </a> - <a href="delivery/using/communication-channels.md"> コミュニケーションチャネル </a> - <a href="delivery/using/about-personalization.md">Personalization</a> - <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/create-message" target="_blank"> プルーフの送信</a> （Campaign v8 ドキュメント） - <a href="delivery/using/get-started-a-b-testing.md">A/B テスト - <a href="message-center/using/about-transactional-messaging.md"> トランザクションメッセージ </a> - <a href="interaction/using/interaction-and-offer-management.md"> インタラクションとオファー管理</a> - <a href="https://experienceleague.adobe.com/ja/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank"> ワークフローを使用した自動化</a> （Campaign v8 ドキュメント） - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=ja" target="_blank"> マーケティングキャンペーン </a> - <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank"> メッセージトラッキング </a> （Campaign v8 ドキュメント） - <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank"> レポート </a> （Campaign v8 ドキュメント）</a>
+      <strong>マーケター</strong><br/><a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">ユーザーインターフェイス</a>（Campaign v8 ドキュメント）- <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/data/import-export/import" target="_blank">データのインポートとエクスポート</a>（Campaign v8 ドキュメント）- <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">リストの作成</a>（Campaign v8 ドキュメント）- <a href="delivery/using/about-services-and-subscriptions.md">サービスと購読</a> - <a href="delivery/using/communication-channels.md">通信チャネル</a> - <a href="delivery/using/about-personalization.md">パーソナライゼーション</a> - <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/create-message" target="_blank">配達確認の送信</a>（Campaign v8 ドキュメント）- <a href="delivery/using/get-started-a-b-testing.md">A/B テスト</a> - <a href="message-center/using/about-transactional-messaging.md">トランザクションメッセージ</a> - <a href="interaction/using/interaction-and-offer-management.md">インタラクションとオファーの管理</a> - <a href="https://experienceleague.adobe.com/ja/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">ワークフローを使用した自動化</a>（Campaign v8 ドキュメント）- <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=ja" target="_blank">マーケティングキャンペーン</a> - <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">メッセージトラッキング</a>（Campaign v8 ドキュメント）- <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">レポート</a>（Campaign v8 ドキュメント）
     </td>
     <td>
       <img src="assets/do-not-localize/icon-dev.svg" width="35px">
       <br/>
-      <strong>開発者</strong><br/><a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/datamodel" target="_blank"> データモデルの説明</a> （Campaign v8 ドキュメント） - <a href="configuration/using/about-schema-reference.md"> スキーマ構造</a> - <a href="configuration/using/editing-forms.md">入力フォーム </a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/ja/tools/campaign-api" target="_blank">JSAPI参照ドキュメント </a> - <a href="configuration/using/about-custom-recipient-table.md"> カスタム受信者テーブル </a>
+      <strong>開発者</strong><br/><a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/datamodel" target="_blank">データモデルの説明</a>（Campaign v8 ドキュメント）-<a href="configuration/using/about-schema-reference.md">スキーマの構造</a> - <a href="configuration/using/editing-forms.md">入力フォーム</a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/ja/tools/campaign-api" target="_blank">JSAPI 参照ドキュメント</a> - <a href="configuration/using/about-custom-recipient-table.md">カスタム受信者テーブル</a>
     </td>
   </tr>
 </table>
 
-## v7からv8へ {#from-v7-to-v8}
+## v7 から v8 へ {#from-v7-to-v8}
 
-Campaign v8 ドキュメントに記載されているコンテンツは、v7 ドキュメントから削除されました。 この表を使って探してください。
+Campaign v8 ドキュメントで文書化されているコンテンツは、v7 ドキュメントから削除されました。 コンテンツを検索するには、この表を使用してください。
 
-| お探しの場合… | Campaign v8 ドキュメントを参照する |
+| 検索している場合… | Campaign v8 ドキュメントに移動 |
 | --- | --- |
-| ユーザーインターフェイス | [&#x200B; ユーザーインターフェイスの確認](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
-| プロファイル、リスト、読み込みと書き出し | [&#x200B; プロファイルとデータの読み込み](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
-| ワークフロー | [&#x200B; ワークフローについて](https://experienceleague.adobe.com/ja/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} |
-| マーケティングキャンペーン | [&#x200B; マーケティングキャンペーンの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/automation/campaign-orchestration/set-up-campaigns){target="_blank"} |
-| 配信の作成と送信 | [&#x200B; メッセージの作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
-| ビルトインレポート | [&#x200B; レポートの概要](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
+| ユーザーインターフェイス | [ユーザーインターフェイスの確認](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
+| プロファイル、リスト、インポートとエクスポート | [プロファイルとデータのインポート](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
+| ワークフロー | [ワークフローについて](https://experienceleague.adobe.com/ja/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} |
+| マーケティングキャンペーン | [マーケティングキャンペーンの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/automation/campaign-orchestration/set-up-campaigns){target="_blank"} |
+| 配信の作成と送信 | [メッセージの作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
+| ビルトインレポート | [レポートの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
 | 権限 | [権限の基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
 | 入力フォーム | [入力フォームの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
 

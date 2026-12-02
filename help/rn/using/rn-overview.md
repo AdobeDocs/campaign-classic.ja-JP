@@ -36,7 +36,7 @@ topic_v2:
 source-git-commit: e737155048b50f18207ab7d2f3dfd4a4b0d48557
 workflow-type: tm+mt
 source-wordcount: '1202'
-ht-degree: 98%
+ht-degree: 99%
 ---
 # リリースの更新 {#rn-overview}
 
@@ -198,4 +198,4 @@ Adobe Campaign Classic では、お客様に価値を提供するために、様
 * [廃止予定の機能と削除された機能](../../rn/using/deprecated-features.md)
 * [ビルドのアップグレードに関する FAQ](../../platform/using/faq-build-upgrade.md)
 
-新しい[!DNL Adobe CX Enterprise] ソリューション リリースについて知るには、[Adobe Priority Product Update](https://www.adobe.com/jp/subscription/priority-product-update.html)に登録してください。
+新しい [!DNL Adobe CX Enterprise] ソリューションリリースについての情報を得るには、[Adobe Priority Product Update](https://www.adobe.com/jp/subscription/priority-product-update.html) を購読してください。

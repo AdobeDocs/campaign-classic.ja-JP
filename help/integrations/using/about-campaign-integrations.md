@@ -41,19 +41,19 @@ topic_v2:
 source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
 source-wordcount: '925'
-ht-degree: 58%
+ht-degree: 84%
 ---
 # Adobe Campaign 統合の基本を学ぶ {#about-campaign-integrations}
 
-[!DNL Adobe CX Enterprise]は、共通のデータ プラットフォーム上に構築されたクラス最高の統合ソリューションの包括的なセットであり、強力なソリューションとアプリの共通セットを備えています。
+[!DNL Adobe CX Enterprise] は、強力なソリューションとアプリの共通セットを使用して、共通データプラットフォーム上に構築された、クラス最高の統合ソリューションの包括的なセットです。
 
-Adobe Campaignと[!DNL CX Enterprise] ソリューション間で利用できる機能統合について詳しくは、[このページ &#x200B;](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/integrations){_blank}を参照してください。
+Adobe Campaign と [!DNL CX Enterprise] ソリューション間で使用できる機能統合について詳しくは、[このページ](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/integrations){_blank}を参照してください。
 
 Adobe Campaign と統合できるアドビのソリューションとアプリサービスの完全なリスト、および関連ドキュメントについては、[この節](#experience-cloud-integrations)を参照してください。
 
 >[!NOTE]
 >
->Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 Campaignとソリューションの接続について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/integration){target=_blank}を参照してください。
+>Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 Campaign をソリューションと接続する方法について詳しくは、[Campaign v8 ドキュメント](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/integration){target=_blank}を参照してください。
 >
 >[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/integration){target="_blank"}
 
@@ -64,21 +64,21 @@ Adobe Campaign と統合できるアドビのソリューションとアプリ�
 
 ## ソリューションのリンク {#working-with-experience-cloud-solutions}
 
-複数のソリューションを[!DNL CX Enterprise]にリンクできます。 **組織**&#x200B;は、管理者がグループとユーザーを設定し、[!DNL CX Enterprise]のシングルサインオン （SSO）を制御できるようにする顧客エンティティです。 組織は、すべての[!DNL CX Enterprise]製品とソリューションにまたがるログイン会社のような役割を果たします。 ほとんどの場合、組織は勤務先の会社名です。 ただし、1 つの会社が多くの組織を持つことができます。
+複数のソリューションを [!DNL CX Enterprise] にリンクできます。 **組織**&#x200B;とは、管理者がグループとユーザーを設定し、[!DNL CX Enterprise] でのシングルサインオン（SSO）を制御できる顧客エンティティのことです。 組織は、すべての [!DNL CX Enterprise] 製品およびソリューションにまたがるログイン会社のように動作します。 ほとんどの場合、組織は勤務先の会社名です。 ただし、1 つの会社が多くの組織を持つことができます。
 
-組織管理と[!DNL CX Enterprise] アカウントのリンクについて詳しくは、[Adobe Experience Cloud ヘルプポータル &#x200B;](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/organizations){_blank}を参照してください。
+組織管理と [!DNL CX Enterprise] アカウントのリンク付けについて詳しくは、[Adobe Experience Cloud ヘルプポータル](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/organizations){_blank}で説明しています。
 
 ## ID と Cookie の管理 {#id-and-cookies}
 
-Adobe Campaignをインストールする場合、または既存のインストールを[!DNL CX Enterprise]と統合する場合、[Adobe Experience Cloud Identity Service](https://experienceleague.adobe.com/ja/docs/id-service/using/home){_blank}が有効になります。 このサービスは、Adobe Campaign がトラッキング機能のために最初に使用した永続 Cookie を置き換えます。
+Adobe Campaign をインストールする場合、または既存のインストールを [!DNL CX Enterprise] に統合する場合、[Adobe Experience Cloud ID サービス](https://experienceleague.adobe.com/ja/docs/id-service/using/home){_blank}は有効になっています。 このサービスは、Adobe Campaign がトラッキング機能のために最初に使用した永続 Cookie を置き換えます。
 
-Adobe Experience Cloud Identity Service （ID サービス）は、[!DNL CX Enterprise]内のすべてのソリューションの訪問者を識別する汎用的で永続的なIDを提供します。
+Adobe Experience Cloud ID サービス（ID サービス）は、[!DNL CX Enterprise] 内のすべてのソリューションをまたいで訪問者を識別する、永続的な汎用 ID を提供します。
 
 ユニーク訪問者 ID が受信者に割り当てられ、トラッキングログが生成されます。 この ID は、**[!UICONTROL nms:trackingLogRcp]** テーブルの「**[!UICONTROL 依頼者 UUID（@sourceID）]**」フィールドに保存されます。 **そのため、訪問者 ID サービスが実装される前に存在していた受信者のトラッキングデータは、これ以降使用することはできません。**
 
-その後、IDは、同じCNAMEを持つ他の[!DNL CX Enterprise]個のソリューションによって認識されます。 [詳細情報](https://experienceleague.adobe.com/ja/docs/id-service/using/reference/analytics-reference/cname){_blank}。
+この ID は、他の [!DNL CX Enterprise] ソリューションにより、同じ CNAME で認識されます。 [詳細情報](https://experienceleague.adobe.com/ja/docs/id-service/using/reference/analytics-reference/cname){_blank}。
 
-## [!DNL CX Enterprise]統合 {#experience-cloud-integrations}
+## [!DNL CX Enterprise] 統合 {#experience-cloud-integrations}
 
 次の表は、使用可能な[!DNL CX Enterprise]統合ドキュメントへのアクセスを提供します。
 
@@ -104,15 +104,15 @@ Adobe Experience Cloud Identity Service （ID サービス）は、[!DNL CX Ente
   </tr> 
   <tr> 
    <td> <strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> この統合を構成して、お使いのCX Enterprise ソリューションとアプリ間でオーディエンスを共有します。<br /> <p>Adobe Campaign と Adobe Audience Manager の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#audience-sharing"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+   <td> CX Enterprise ソリューションと使用するアプリとの間でオーディエンスを共有するには、この統合を設定します。 <br /> <p>Adobe Campaign と Adobe Audience Manager の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#audience-sharing"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Assets</strong><br /> </td> 
-   <td> CX Enterprise ライブラリのアセットを、Adobe Campaignで作成されたメールやランディングページに挿入するには、この統合機能を設定します。<br /> <p>Adobe CampaignとAssetsの連携について<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">詳細情報</a>。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+   <td> Adobe Campaign で作成したメールとランディングページに CX Enterprise ライブラリからアセットを挿入するには、この統合を設定します。<br /> <p>Adobe CampaignとAssetsの連携について<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">詳細情報</a>。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> Adobe Campaign で作成したメールとランディングページに <strong>AEM Assets</strong> ライブラリからアセットを挿入するには、この統合を設定します。<br /> <p>Adobe Campaign と AEM Assets の統合について詳しくは、<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
+   <td> Adobe Campaign で作成したメールとランディングページに <strong>AEM Assets</strong> ライブラリからアセットを挿入するには、この統合を設定します。<br /> <p>Adobe Campaign と AEM Assets の統合について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">こちら</a>を参照してください。 <a href="other-v7-specificities.md#assets"> オンプレミスおよびハイブリッドの詳細</a>も参照してください。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Experience Cloud Triggers</strong><br /> </td> 
@@ -137,7 +137,7 @@ Adobe Experience Cloud Identity Service （ID サービス）は、[!DNL CX Ente
   </tr> 
   <tr> 
    <td> <strong>Adobe ID 管理システム（IMS）- Adobe ID</strong><br /> </td> 
-   <td> 他のCX Enterprise ソリューションと同じAdobe IDを使用してAdobe Campaignに接続するようにAdobe IMSを構成します。<br /> CX Enterprise統合に関連する特定の機能を使用するには、Adobe IDを使用してログインする必要があります。<br /> <p>Adobe Campaign での Adobe ID の実装について詳しくは、<a href="../../integrations/using/about-adobe-id.md">こちら</a>を参照してください。</p><br /> </td> 
+   <td> 他の CX Enterprise ソリューションと同じ Adobe ID を使用して Adobe Campaign に接続するには、Adobe IMS を設定します。<br /> CX Enterprise 統合にリンクした特定の機能を使用するには、Adobe ID を使用してログインする必要があります。<br /> <p>Adobe Campaign での Adobe ID の実装について詳しくは、<a href="../../integrations/using/about-adobe-id.md">こちら</a>を参照してください。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Adobe Analytics Connector</strong><br /> </td> 

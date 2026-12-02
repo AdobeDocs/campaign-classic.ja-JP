@@ -41,7 +41,7 @@ topic_v2:
 source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '1259'
-ht-degree: 89%
+ht-degree: 99%
 ---
 # 購読を管理{#managing-subscriptions}
 
@@ -66,7 +66,7 @@ ht-degree: 89%
 
 >[!NOTE]
 >
->ダブルオプトインを使用して購読フォームを作成するサンプルについては、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"} （Campaign v8 ドキュメント）を参照してください。
+>ダブルオプトインを備えた購読フォームを作成するサンプルについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
 ## 情報サービスの作成 {#creating-an-information-service}
 
@@ -156,9 +156,9 @@ ht-degree: 89%
 * 一連の受信者をこのサービスに自動的に購読登録します。 受信者のリストは、フィルタリング操作、グループ、フォルダー、インポートまたはマウスを使用した直接選択から取得できます。 この受信者を購読登録するには、プロファイルを選択して右クリックします。 **[!UICONTROL アクション／サービスの購読選択]**&#x200B;を選択し、該当するサービスを選択して、操作を開始します。
 * 受信者をインポートして、情報サービスに自動的に購読登録します。 そのためには、インポートアシスタントの最後のステップで、該当するサービスを選択します。
 
-  詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
+  詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
-* 受信者をサービスに購読登録できる Web フォームを使用します。
+* 受信者をサービスに購読登録できる ｗeb フォームを使用します。
 
   詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
@@ -166,7 +166,7 @@ ht-degree: 89%
 
   ![](assets/s_ncs_user_subscribe_from_wf.png)
 
-  ワークフローとその使用方法については、[この節](https://experienceleague.adobe.com/ja/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} （Campaign v8 ドキュメント）で詳しく説明しています。
+  ワークフローとその使用方法について詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
 ### 受信者のサービスからの購読解除 {#unsubscribing-a-recipient-from-a-service}
 
@@ -176,7 +176,7 @@ ht-degree: 89%
 
 デフォルトの登録解除リンクは、配信アシスタントに表示されるコンテンツエディターのツールバーにある最後のボタンから挿入されます（[パーソナライゼーションについて](about-personalization.md)を参照）。 受信者がこのリンクをクリックすると、プロファイルがブロックリストに登録されます（オプトアウト）。つまり、この受信者は、あらゆる配信アクションのターゲットにされなくなります。
 
-ただし、受信者は、すべてのサービスを購読解除することなく、1 つのサービスの登録解除を選択できます。 これを許可するには、web フォーム（[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"} （Campaign v8 ドキュメント）を参照）を使用するか、パーソナライズされた購読解除リンクを挿入します。 詳しくは、[Campaign v8 ドキュメント](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=ja){target="_blank"}を参照してください。
+ただし、受信者は、すべてのサービスを購読解除することなく、1 つのサービスの登録解除を選択できます。 この選択を可能にするには、web フォームを使用するか（[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"}（Campaign v8 ドキュメント）を参照）、パーソナライズされた購読解除リンクを挿入します。 詳しくは、[Campaign v8 ドキュメント](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=ja){target="_blank"}を参照してください。
 
 受信者プロファイルから手動で受信者を購読解除することもできます。 そのためには、該当する受信者の「**[!UICONTROL 購読]**」タブをクリックし、該当する情報サービスを選択し、「**[!UICONTROL 削除]**」をクリックします。
 

@@ -36,9 +36,9 @@ topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
 source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '209'
-ht-degree: 91%
+ht-degree: 100%
 ---
 # Adobe Campaign と Adobe Analytics の連携 {#adobe-analytics-connector-gs}
 
@@ -55,7 +55,7 @@ Adobe Campaign-Adobe Analytics コネクタの使用を開始する前に、次�
 * 専用パッケージを使用して、web 分析コネクタアドオンをお使いの環境にインストールする必要があります。
 
   * ハイブリッド実装およびオンプレミス実装の場合は、この[ページ](adobe-analytics-provisioning.md)で説明されているプロビジョニング手順に必ず従ってください。
-  * ホスターまたはManaged Cloud Services ユーザーとしてCampaignを[!DNL Adobe CX Enterprise]のサービスとソリューションに接続するには、Adobeにお問い合わせください。
+  * Hoster ユーザーまたは Managed Cloud Services ユーザーとして、Campaign を [!DNL Adobe CX Enterprise] サービスおよびソリューションに接続するには、アドビにお問い合わせください。
 
 
 ## 設定と使用法 {#adobe-analytics-connector-usage}

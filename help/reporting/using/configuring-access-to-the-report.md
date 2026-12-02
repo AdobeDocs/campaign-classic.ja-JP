@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '817'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # レポートへのアクセスの設定{#configuring-access-to-the-report}
 
@@ -141,7 +141,7 @@ ht-degree: 95%
 
 特定の設定では、エラーを制御できます。 レポートの URL には **_uuid** 設定が含まれています。 それに **&amp;_preview** 設定や **&amp;_debug** 設定を追加できます。
 
-これらの設定について詳しくは、[Web フォーム &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"} （Campaign v8 ドキュメント）の章の&#x200B;**Web フォームプロパティの定義** セクションを参照してください。
+これらの設定について詳しくは、[Web フォーム](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"}（Campaign v8 ドキュメント）の章の **Web フォームプロパティの定義**&#x200B;の節を参照してください。
 
 ## レポートを公開 {#publishing-the-report}
 

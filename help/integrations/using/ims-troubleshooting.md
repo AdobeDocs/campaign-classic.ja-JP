@@ -34,9 +34,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '500'
-ht-degree: 86%
+ht-degree: 100%
 ---
 # IMS のトラブルシューティング{#ims-troubleshooting}
 
@@ -45,7 +45,7 @@ ht-degree: 86%
 
 >[!NOTE]
 >
->Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 Adobe IDでのログインとログインに関する問題のトラブルシューティングについて詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/connect){target=_blank}を参照してください。
+>Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 Adobe ID を使用したログインと、ログインに関する問題のトラブルシューティングについて詳しくは、[Campaign v8 ドキュメント](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/connect){target=_blank}を参照してください。
 >
 >[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/new/connect){target="_blank"}
 
@@ -62,9 +62,9 @@ ht-degree: 86%
 
 外部アカウントに「**製品コンテキスト**」フィールドがある場合、その値が **dma_campaign_classic** に設定されていることを確認します。
 
-Campaignと[!DNL Adobe CX Enterprise]の製品コンテキストが同じであることを確認してください。
+Campaign と [!DNL Adobe CX Enterprise] の製品コンテキストが同じ値であることを確認します。
 
-例えば、**製品コンテキスト**&#x200B;が表示されない場合、Campaignと[!DNL CX Enterprise]の両方で、デフォルトの製品コンテキストは&#x200B;**dma_campaign**&#x200B;である必要があります。 **製品コンテキスト** フィールドが表示される場合、デフォルトの製品コンテキストは、Campaignと[!DNL CX Enterprise]の両方で&#x200B;**dma_campaign_classic**&#x200B;である必要があります。
+例えば、「**製品コンテキスト**」が表示されない場合は、Campaign と [!DNL CX Enterprise] の両方でデフォルトの製品コンテキストを **dma_campaign** にする必要があります。 「**製品コンテキスト**」フィールドが表示される場合は、Campaign と [!DNL CX Enterprise] の両方でデフォルトの製品コンテキストを **dma_campaign_classic** にする必要があります。
 
 **[!UICONTROL IMS サーバー URL]**
 

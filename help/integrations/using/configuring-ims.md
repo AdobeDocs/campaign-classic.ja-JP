@@ -30,9 +30,9 @@ subfeature_v2:
   - id: a14877cc-63b1-41d9-bf0b-5f97cadd0417
     internal-label: Configuration guidelines
 source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '372'
-ht-degree: 91%
+ht-degree: 100%
 ---
 # IMS の設定{#configuring-ims}
 
@@ -43,12 +43,12 @@ ht-degree: 91%
 
 ## 前提条件 {#prerequisites}
 
-* [!DNL Adobe CX Enterprise]組織名とIDが必要です。 組織 ID を見つけるには、[このページ](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=ja){_blank}を参照してください。
-* [!DNL CX Enterprise]にユーザーを追加する必要があります。 詳しくは、[このページ](https://experienceleague.adobe.com/docs/core-services/interface/administration/admin-getting-started.html?lang=ja){_blank}を参照してください。
+* [!DNL Adobe CX Enterprise] の組織名と組織 ID が必要です。 組織 ID を見つけるには、[このページ](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=ja){_blank}を参照してください。
+* [!DNL CX Enterprise] にユーザーを追加する必要があります。詳しくは、[このページ](https://experienceleague.adobe.com/docs/core-services/interface/administration/admin-getting-started.html?lang=ja){_blank}を参照してください。
 
 >[!NOTE]
 >
->Adobe Campaignと同期する[!DNL CX Enterprise] グループにユーザーがリンクされていることを確認してください。 [詳細情報](#configuring-the-external-account)。
+>Adobe Campaign と同期される [!DNL CX Enterprise] グループにユーザーがリンクされているか確認してください。 [詳細情報](#configuring-the-external-account)。
 
 ## コンソールの更新 {#updating-the-console}
 

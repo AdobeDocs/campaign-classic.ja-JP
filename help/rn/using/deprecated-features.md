@@ -143,7 +143,7 @@ Campaign Classic 機能の差し迫った削除／置換を伝達するため、
   </tr>
   <tr>
   <td>Demdex ドメイン<br></td>
-  <td><p> Campaign 21.1.3 リリース以降、Adobe CX Enterprise へのオーディエンスのインポートおよびエクスポートに demdex ドメインを使用できなくなりました。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">詳細情報</a>（Campaign v8 ドキュメント）</p> 
+  <td><p> Campaign 21.1.3 リリース以降、Adobe CX Enterprise へのオーディエンスのインポートおよびエクスポートに demdex ドメインを使用できなくなりました。 <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">詳細情報</a>（Campaign v8 ドキュメント）</p> 
   </td>
   </tr>
    <tr> 

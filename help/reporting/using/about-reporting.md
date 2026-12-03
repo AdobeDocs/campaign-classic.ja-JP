@@ -47,7 +47,7 @@ Adobe Campaignでは、組み込みレポート、記述分析、カスタムレ
 * [組み込みレポート &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports){target="_blank"}：アクセス方法、および[&#x200B; グローバルレポート &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports){target="_blank"}と[配信レポート &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/ac-reports/delivery-reports){target="_blank"}。
 * [&#x200B; レポートのベストプラクティス &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/best-practices){target="_blank"}：ニーズを分析し、レポートのデザインを最適化します。
 * [母集団を分析](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/analyzing-populations/about-descriptive-analysis){target="_blank"}: アシスタントを使用して記述的な分析レポートを作成し、それらを管理し、ユースケースを実行します。
-* [新しいレポートを作成](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}: カスタムレポートを作成する主な手順、次に[新しいレポートを作成する](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}、データ、テーブル、グラフ、レイアウト、条件付きコンテンツ、高度な機能、プロパティ、アクセスおよびアクションを収集します。
+* [新しいレポートを作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}: カスタムレポートを作成する主な手順、次に[新しいレポートを作成する](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}、データ、テーブル、グラフ、レイアウト、条件付きコンテンツ、高度な機能、プロパティ、アクセスおよびアクションを収集します。
 * [&#x200B; キューブの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes){target="_blank"}: キューブとインジケーターを作成し、ピボットテーブルを使用してデータを調査します。
 
 ## Campaign v7のレポート詳細 {#v7-specificities}
@@ -71,7 +71,7 @@ Campaign v7では、メール配信の&#x200B;**成功率**&#x200B;は次のよ�
 * 一時的なバウンスの再試行が成功しても、レートは変更されず、ログは&#x200B;**送信済み**&#x200B;です。
 * 再試行が失敗すると、率は減少し、ログは&#x200B;**失敗**&#x200B;になります。
 
-Campaign v8では、電子メールフィードバックが電子メールフィードバックサービス（EFS）によって処理される場合、計算が異なります。 詳しくは、[&#x200B; データの鮮度とメール配信率](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}を参照してください。
+Campaign v8では、電子メールフィードバックが電子メールフィードバックサービス（EFS）によって処理される場合、計算が異なります。 詳しくは、[&#x200B; データの鮮度とメール配信率](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}を参照してください。
 
 ### データの鮮度 {#data-freshness}
 

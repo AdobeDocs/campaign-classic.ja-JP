@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1846'
-ht-degree: 98%
+source-wordcount: '1862'
+ht-degree: 97%
 ---
 # 非推奨（廃止予定）および削除された機能 {#deprecated-and-removed-features}
 
@@ -135,7 +135,7 @@ Campaign Classic 機能の差し迫った削除／置換を伝達するため、
   </td>
   </tr>
    <td>レポート<br></td>
-   <td><p>Adobe Flash Player の提供終了に伴い、ゲージレポートとグラフレンダリングエンジンは使用できなくなりました。 <a href="../../reporting/using/creating-a-new-report.md">詳細情報</a></p>
+   <td><p>Adobe Flash Player の提供終了に伴い、ゲージレポートとグラフレンダリングエンジンは使用できなくなりました。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">詳細情報</a></p>
   </tr>
   <tr>  
    <td>FAX チャネル<br></td>

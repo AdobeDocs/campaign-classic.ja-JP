@@ -8,9 +8,9 @@ user-guide-description: Adobe Campaign Classic v7 に関する製品ドキュメ
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1217'
+source-wordcount: '1129'
 ht-degree: 99%
 ---
 
@@ -41,6 +41,7 @@ ht-degree: 99%
     + [プロファイルについて](platform/using/about-profiles.md)
     + [データの更新](platform/using/updating-data.md)
   + [データのインポートとエクスポート](platform/using/import-and-export-data.md)
+  + [レポートの基本を学ぶ](reporting/using/about-reporting.md)
   + 権限 {#permissions}
     + [権限の基本を学ぶ](platform/using/access-management.md)
     + ネイティブ認証（レガシー） {#native}
@@ -345,30 +346,6 @@ ht-degree: 99%
     + [エンジンの標準動作の変更](interaction/using/hooks.md)
     + [分散アーキテクチャ](interaction/using/distributed-architectures.md)
     + [データバッファーの設定](installation/using/interaction-data-buffer.md)
-+ レポートの設計と共有 {#reporting}
-  + レポートの基本を学ぶ {#reporting-in-adobe-campaign}
-    + [レポートのベストプラクティス](reporting/using/best-practices.md)
-  + ビルトインレポートへのアクセス {#accessing-built-in-reports}
-    + [ビルトインレポートについて](reporting/using/about-campaign-built-in-reports.md)
-  + 母集団の分析 {#analyzing-populations}
-    + [記述的分析とは](reporting/using/about-descriptive-analysis.md)
-    + [最初の記述的分析レポートの作成](reporting/using/using-the-descriptive-analysis-wizard.md)
-    + [分析レポートの管理と設定](reporting/using/processing-a-report.md)
-    + [分析レポートのユースケース](reporting/using/use-cases.md)
-  + レポートの新規作成 {#creating-new-reports}
-    + [レポートを設計するための主な手順](reporting/using/about-reports-creation-in-campaign.md)
-    + [レポートの新規作成](reporting/using/creating-a-new-report.md)
-    + [分析するデータの収集](reporting/using/collecting-data-to-analyze.md)
-    + [コンテキストの使用](reporting/using/using-the-context.md)
-    + [テーブルの作成](reporting/using/creating-a-table.md)
-    + [グラフの作成](reporting/using/creating-a-chart.md)
-    + [要素のレイアウト](reporting/using/element-layout.md)
-    + [条件付きコンテンツの定義](reporting/using/defining-a-conditional-content.md)
-    + [高度な機能](reporting/using/advanced-functionalities.md)
-    + [レポートのプロパティ](reporting/using/properties-of-the-report.md)
-    + [レポートへのアクセスの設定](reporting/using/configuring-access-to-the-report.md)
-    + [レポートに対するアクション](reporting/using/actions-on-reports.md)
-  + [キューブを使用したレポートの設計](reporting/using/ac-cubes.md)
 + [!DNL Adobe CX Enterprise] との統合 {#integrating-with-adobe-experience-cloud}
   + [Campaign 統合の基本を学ぶ](integrations/using/about-campaign-integrations.md)
   + [Adobe テクニカルアカウントの作成](integrations/using/oauth-technical-account.md)

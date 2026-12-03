@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '8113'
+source-wordcount: '8130'
 ht-degree: 8%
 ---
 # サーバー設定ファイル{#the-server-configuration-file}
@@ -729,7 +729,7 @@ phantomjs - -ignore-ssl-errors=true '$(XTK_INSTALL_DIR)/bin/htmlToPdf.js' '-out:
 
 **javaScript** ノードの様々なパラメーターを次に示します。 これは、JavaScript インタープリターの設定です。
 
-詳細については、[&#x200B; レポートに関するドキュメント &#x200B;](../../reporting/using/actions-on-reports.md#memory-allocation)を参照してください。
+詳細については、[&#x200B; レポートに関するドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}を参照してください。
 
 <table> 
  <thead> 

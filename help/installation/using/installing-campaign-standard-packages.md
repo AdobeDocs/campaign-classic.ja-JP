@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1503'
-ht-degree: 17%
+source-wordcount: '1515'
+ht-degree: 18%
 ---
 # Campaign Classicのビルトインパッケージのインストール{#installing-campaign-standard-packages}
 
@@ -168,7 +168,7 @@ ht-degree: 17%
   </tr> 
   <tr> 
    <td> マーケティング分析<br /> </td> 
-   <td> データの分析と測定、統計の計算、レポートの作成と計算の簡素化と最適化が可能です。 また、レポートを作成し、ターゲット母集団を構築することもできます。 オプション。 <a href="../../reporting/using/ac-cubes.md">詳細情報</a><br /> </td> 
+   <td> データの分析と測定、統計の計算、レポートの作成と計算の簡素化と最適化が可能です。 また、レポートを作成し、ターゲット母集団を構築することもできます。 オプション。 <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes" target="_blank">詳細情報</a><br /> </td> 
    <td> マーケティング <br /> </td> 
   </tr> 
   <tr> 

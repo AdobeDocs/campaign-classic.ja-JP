@@ -369,11 +369,11 @@ Adobe Campaign データからインサイトを収集するには、標準レ�
 
 #### トラッキングデータを保持する方法
 
-トラッキングデータを保存するには、Adobe Campaign から情報システムにエクスポートする必要があります。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）。
+トラッキングデータを保存するには、Adobe Campaign から情報システムにエクスポートする必要があります。 [詳細情報](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）。
 
 >[!IMPORTANT]
 >
->次の例は、デフォルトのプロファイルスキーマである、標準の `nms:Recipient` スキーマに焦点を当てています。 カスタムプロファイルに添付された追加のカスタムターゲットマッピングを使用する場合は、このエクスポート戦略をすべてのカスタムログテーブルに拡張することをお勧めします。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}（Campaign v8 ドキュメント）。
+>次の例は、デフォルトのプロファイルスキーマである、標準の `nms:Recipient` スキーマに焦点を当てています。 カスタムプロファイルに添付された追加のカスタムターゲットマッピングを使用する場合は、このエクスポート戦略をすべてのカスタムログテーブルに拡張することをお勧めします。 [詳細情報](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}（Campaign v8 ドキュメント）。
 
 ##### 原則
 

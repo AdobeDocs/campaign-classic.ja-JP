@@ -729,7 +729,7 @@ phantomjs - -ignore-ssl-errors=true '$(XTK_INSTALL_DIR)/bin/htmlToPdf.js' '-out:
 
 **javaScript** ノードの様々なパラメーターを次に示します。 これは、JavaScript インタープリターの設定です。
 
-詳細については、[&#x200B; レポートに関するドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}を参照してください。
+詳細については、[&#x200B; レポートに関するドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}を参照してください。
 
 <table> 
  <thead> 

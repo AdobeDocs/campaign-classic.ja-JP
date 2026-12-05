@@ -77,7 +77,7 @@ AEM専用のセキュリティゾーンを作成することを強くお勧め�
 
 ## Assets {#assets}
 
-この機能の使用方法について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}を参照してください。
+この機能の使用方法について詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}を参照してください。
 
 オンプレミスおよびハイブリッドのデプロイメントの詳細は次のとおりです。
 
@@ -87,7 +87,7 @@ Adobe Experience Cloud から共有されるアセットは、メールやラン
 
 1. 新しいメールまたは新しいランディングページを作成します。
 
-   Adobe Experience Manager アセットライブラリのアセットを使用する場合は、[統合の設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}時に作成された配信テンプレートを使用します（Campaign v8 ドキュメント）。
+   Adobe Experience Manager アセットライブラリのアセットを使用する場合は、[統合の設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}時に作成された配信テンプレートを使用します（Campaign v8 ドキュメント）。
 
    この特定のテンプレートがない場合、配信の&#x200B;**プロパティ**&#x200B;で、「**[!UICONTROL コンテンツ編集モード]**」（「**[!UICONTROL 詳細]**」タブ）が「**DCE**」に設定され、AEM Assets リソースライブラリへのアクセスに使用する AEM 外部アカウントが入力されていることを確認してください。
 
@@ -107,7 +107,7 @@ Adobe Experience Cloud から共有されるアセットは、メールやラン
 
 1. 表示される選択ウィンドウで画像を選択し、確定します。
 
-   Adobe Campaign インスタンスの設定により、Adobe Experience Cloud ライブラリまたは AEM Assets ライブラリからの画像を使用できます。 「[Assetsへのアクセスの設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"} （Campaign v8 ドキュメント）」の節を参照してください。
+   Adobe Campaign インスタンスの設定により、Adobe Experience Cloud ライブラリまたは AEM Assets ライブラリからの画像を使用できます。 「[Assetsへのアクセスの設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"} （Campaign v8 ドキュメント）」の節を参照してください。
 
    ![](assets/dam_shared_image_selection.png)
 

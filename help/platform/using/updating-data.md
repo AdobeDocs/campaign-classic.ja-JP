@@ -118,7 +118,7 @@ ht-degree: 98%
 
    ![](assets/s_ncs_user_export_list_start.png)
 
-   エクスポートアシスタントの設定方法について詳しくは、[このセクション](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
+   エクスポートアシスタントの設定方法について詳しくは、[このセクション](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
 ## サービスの購読 {#subscribing-to-a-service}
 

@@ -135,7 +135,7 @@ Campaign Classic 機能の差し迫った削除／置換を伝達するため、
   </td>
   </tr>
    <td>レポート<br></td>
-   <td><p>Adobe Flash Player の提供終了に伴い、ゲージレポートとグラフレンダリングエンジンは使用できなくなりました。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">詳細情報</a></p>
+   <td><p>Adobe Flash Player の提供終了に伴い、ゲージレポートとグラフレンダリングエンジンは使用できなくなりました。 <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">詳細情報</a></p>
   </tr>
   <tr>  
    <td>FAX チャネル<br></td>

@@ -35,7 +35,7 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1842'
 ht-degree: 100%
 ---
@@ -192,7 +192,7 @@ You can now add your Campaign product profile to the project, as detailed below:
 
 API 統合手順について詳しくは、以下のコードサンプルを参照してください。
 
-Adobe Identity Management System （IMS）認証を使用して WSDL ファイルを生成する際は、Postman 呼び出しに「Authorization: Bearer &lt;IMS_Technical_Token_Token>」を追加してください。
+Adobe ID 管理システム（IMS）認証を使用して WSDL ファイルを生成する際は、Postman 呼び出しに「Authorization: Bearer &lt;IMS_Technical_Token_Token>」を追加してください。
 
 ```
 curl --location --request POST 'https://<instance_url>/nl/jsp/schemawsdl.jsp?schema=nms:rtEvent' \--header 'Authorization: Bearer <Technical account access token>'

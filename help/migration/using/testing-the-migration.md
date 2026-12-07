@@ -32,7 +32,7 @@ topic_v2:
 source-git-commit: 75d65377f93a40be104f7ec817e6a7609cccaf93
 workflow-type: tm+mt
 source-wordcount: '739'
-ht-degree: 0%
+ht-degree: 2%
 ---
 # 移行テスト{#testing-the-migration}
 

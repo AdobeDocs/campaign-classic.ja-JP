@@ -106,7 +106,7 @@ ht-degree: 99%
   + Campaign への接続{#connect-to-campaign}
     + [クライアントコンソールのインストール](installation/using/installing-the-client-console.md)
     + Adobe ID を使用した接続 {#connecting-via-an-adobe-id}
-      + [ [!DNL Adobe ID] について](integrations/using/about-adobe-id.md)
+      + [&#x200B; [!DNL Adobe ID] について](integrations/using/about-adobe-id.md)
       + [Adobe [!DNL IMS] の設定](integrations/using/configuring-ims.md)
       + [Adobe [!DNL IMS] の実装](integrations/using/implementing-ims.md)
       + [IMS のトラブルシューティング](integrations/using/ims-troubleshooting.md)

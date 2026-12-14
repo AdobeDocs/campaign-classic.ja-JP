@@ -51,7 +51,7 @@ Adobe Campaign では、ニュースレターなどの情報サービスを作�
 
 >[!TAB  サービスとサブスクリプションに関するドキュメント ]
 
-サービスとサブスクリプションについて詳しくは、[Campaign v8 ドキュメント ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}を参照してください。
+サービスとサブスクリプションについて詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}を参照してください。
 
 
 [![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
@@ -62,7 +62,7 @@ Adobe Campaign では、ニュースレターなどの情報サービスを作�
 サービス、サブスクリプション、配信の共有を管理する方法については、Campaign v8 ドキュメント **を参照してください。**
 
 * [購読の管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}：情報サービスの作成と管理、購読の管理。
-* [ バイラルマーケティングおよびソーシャルマーケティング ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}：受信者がネットワークで配信を共有し、共有を追跡できるようにします。
+* [&#x200B; バイラルマーケティングおよびソーシャルマーケティング &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}：受信者がネットワークで配信を共有し、共有を追跡できるようにします。
 
 
 >[!ENDTABS]

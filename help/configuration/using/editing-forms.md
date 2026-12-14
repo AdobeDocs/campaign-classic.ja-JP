@@ -47,5 +47,5 @@ ht-degree: 33%
 
 ## Campaign v8 ドキュメントの入力フォーム {#v8-documentation}
 
-* [ フォームの編集](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} （Campaign v8 ドキュメント）：フォームのタイプ、画像、シンプルまたはマルチページフォームの作成、ファクトリフォームの変更、フォームの検証。
-* [入力フォーム ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} （Campaign v8 ドキュメント）：入力フォームの構造、書式設定、コンテナおよびコントロール。
+* [&#x200B; フォームの編集](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} （Campaign v8 ドキュメント）：フォームのタイプ、画像、シンプルまたはマルチページフォームの作成、ファクトリフォームの変更、フォームの検証。
+* [入力フォーム &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} （Campaign v8 ドキュメント）：入力フォームの構造、書式設定、コンテナおよびコントロール。

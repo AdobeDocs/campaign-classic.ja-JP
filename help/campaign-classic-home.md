@@ -127,7 +127,7 @@ Campaign v8 ドキュメントで文書化されているコンテンツは、v7
 | 配信の作成と送信 | [メッセージの作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
 | レポート、記述分析、キューブ | [レポートの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
 | A/B テスト | [A/B テストの開始](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"} |
-| シードアドレス | [シードアドレス](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
+| シードアドレス | [シードアドレス](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
 | サービスと購読 | [&#x200B; サブスクリプションの管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} |
 | コンテンツ管理モジュール | [&#x200B; コンテンツ管理について](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"} |
 | 権限 | [権限の基本を学ぶ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |

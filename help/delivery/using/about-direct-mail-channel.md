@@ -37,10 +37,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '388'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '368'
+ht-degree: 89%
 ---
 # ダイレクトメールチャネルについて{#about-direct-mail-channel}
 
@@ -67,15 +67,15 @@ Adobe Campaign を使用すると、ダイレクトメール配信を作成し�
 メール配信の作成とオーディエンスの定義に関連する主な手順について詳しくは、次の **Campaign v8 ドキュメント**&#x200B;を参照してください。
 
 * [ダイレクトメール配信の作成](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ja#creating-a-direct-mail-delivery){target="_blank"}：ダイレクトメール配信の作成に必要な様々な手順について説明します。
-* [ダイレクトメールオーディエンスの定義](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ja#creating-a-direct-mail-delivery#defining-the-direct-mail-audience){target="_blank"}：ターゲットプロファイルを特定して、ダイレクトメール配信のオーディエンスを定義する方法を説明します。
-* [ダイレクトメールコンテンツの定義](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ja#creating-a-direct-mail-delivery#defining-the-direct-mail-content){target="_blank"}：パーソナライゼーション要素やデータフィールドなど、ダイレクトメール配信のコンテンツを定義する方法を説明します。
+* [ダイレクトメールオーディエンスの定義](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ja#defining-the-direct-mail-audience){target="_blank"}：ターゲットプロファイルを特定して、ダイレクトメール配信のオーディエンスを定義する方法を説明します。
+* [ダイレクトメールコンテンツの定義](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ja#defining-the-direct-mail-content){target="_blank"}：パーソナライゼーション要素やデータフィールドなど、ダイレクトメール配信のコンテンツを定義する方法を説明します。
 
 >[!TAB ダイレクトメールの検証と送信]
 
 ダイレクトメール配信を検証および送信する方法について詳しくは、**Campaign v8 ドキュメント**&#x200B;の次のページを参照してください。
 
-* [配信の検証](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ja#creating-a-direct-mail-delivery#validating){target="_blank"}：分析の結果と出力ファイルの内容を確認する方法を説明します。
-* [配信の送信](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ja#creating-a-direct-mail-delivery#start-delivery){target="_blank"}：抽出ファイルを生成してダイレクトメール配信を送信する方法を説明します。
+* [配信の検証](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ja#validating){target="_blank"}：分析の結果と出力ファイルの内容を確認する方法を説明します。
+* [配信の送信](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=ja#start-delivery){target="_blank"}：抽出ファイルを生成してダイレクトメール配信を送信する方法を説明します。
 
 
 

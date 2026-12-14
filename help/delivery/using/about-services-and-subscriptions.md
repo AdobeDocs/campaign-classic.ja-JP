@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: サービスと購読について
+title: サービスと購読
 description: Adobe Campaign のサービスと購読の概要
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Subscriptions
 role: User
 exl-id: eb72f19a-7669-4596-bf9b-8c0ce22b67bf
@@ -35,17 +34,35 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
-workflow-type: ht
-source-wordcount: '159'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '219'
+ht-degree: 46%
 ---
-# サービスと購読について{#about-services-and-subscriptions}
+# サービスと購読{#about-services-and-subscriptions}
 
-Adobe Campaign では、ニュースレターなどの情報サービスを作成および管理したり、そのサービスの購読を管理したりできます。 複数のサービスを並行して定義できます。例えば、Web サイトの特定の商品カテゴリ、テーマまたは分野に関する専門家向けのニュースレター、様々なタイプのアラートメッセージやリアルタイム通知の購読などです。 [購読の管理](managing-subscriptions.md)を参照してください。
-
-配信の受信者が、ソーシャルネットワークまたはプロフェッショナルネットワークのメンバーと情報サービスを共有できるようにすることも可能です。 そのためには、関連リンクを配信に挿入します。 この共有プロセスだけでなく、関連するページへの訪問数もトラッキングできます。 詳しくは、[バイラルおよびソーシャルマーケティング](viral-and-social-marketing.md)を参照してください。
+Adobe Campaign では、ニュースレターなどの情報サービスを作成および管理したり、そのサービスの購読を管理したりできます。 複数のサービスを並行して定義できます。例えば、Web サイトの特定の商品カテゴリ、テーマまたは分野に関する専門家向けのニュースレター、様々なタイプのアラートメッセージやリアルタイム通知の購読などです。
 
 >[!NOTE]
 >
->この機能は、Adobe Campaign で標準となっています。 オプションのアプリケーションであるソーシャルマーケティングを使用すると、Facebook や X（旧 Twitter）から顧客と見込み客に連絡できます。
+>Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。
+
+>[!BEGINTABS]
+
+>[!TAB  サービスとサブスクリプションに関するドキュメント ]
+
+サービスとサブスクリプションについて詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}を参照してください。
+
+
+[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+
+
+>[!TAB  サブスクリプションと共有]
+
+サービス、サブスクリプション、配信の共有を管理する方法については、Campaign v8 ドキュメント **を参照してください。**
+
+* [購読の管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}：情報サービスの作成と管理、購読の管理。
+* [&#x200B; バイラルマーケティングおよびソーシャルマーケティング &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}：受信者がネットワークで配信を共有し、共有を追跡できるようにします。
+
+
+>[!ENDTABS]

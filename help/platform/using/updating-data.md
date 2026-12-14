@@ -32,10 +32,10 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '811'
-ht-degree: 98%
+source-wordcount: '837'
+ht-degree: 96%
 ---
 # データの更新{#updating-data}
 
@@ -122,7 +122,7 @@ ht-degree: 98%
 
 ## サービスの購読 {#subscribing-to-a-service}
 
-ほとんどの場合、受信者は専用のランディングページからニュースレターを購読します。詳しくは、[この節](../../delivery/using/managing-subscriptions.md)を参照してください。 一方で、フィルターを適用した受信者のプロファイルを、手動でサービス（ニュースレターやバイラルサービス）に購読登録することもできます。 手順は次のとおりです。
+ほとんどの場合、受信者は専用のランディングページからニュースレターを購読します。詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}を参照してください。 一方で、フィルターを適用した受信者のプロファイルを、手動でサービス（ニュースレターやバイラルサービス）に購読登録することもできます。 手順は次のとおりです。
 
 1. 購読登録する受信者を選択して、右クリックします。
 1. **[!UICONTROL アクション／サービスの購読選択...]** を選択します。
@@ -152,4 +152,4 @@ ht-degree: 98%
 
 >[!NOTE]
 >
->情報サービスの作成と設定について詳しくは、[このページ](../../delivery/using/managing-subscriptions.md)を参照してください。
+>情報サービスの作成と設定について詳しくは、[このページ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}を参照してください。

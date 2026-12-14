@@ -45,8 +45,8 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1023'
 ht-degree: 100%
 ---
@@ -111,8 +111,8 @@ Adobe Campaign Classic では、**配信品質の監視**&#x200B;は&#x200B;**[!
 **オンプレミスインストールの場合**、配信品質の監視に関する追加のガイドラインを以下に示します。
 
 * プラットフォーム全体で[配信スループット](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"}（Campaign v8 ドキュメント）を定期的にチェックして、元のセットアップと整合性が取れているかどうかを検証します。
-* 配信テンプレートで[再試行](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure)が適切に設定されていることを確認します（再試行期間が 30 分、再試行回数が 21 回以上）。
-* [バウンス](delivery-failures-quarantine.md#bounce-mail-management)メールボックスがアクセス可能で、アカウントの有効期限が近づいていないかを定期的に検証します。
+* 配信テンプレートで[再試行](communication-channels.md)が適切に設定されていることを確認します（再試行期間が 30 分、再試行回数が 21 回以上）。
+* [バウンス](delivery-failures-quarantine.md#bounce-mail-config)メールボックスがアクセス可能で、アカウントの有効期限が近づいていないかを定期的に検証します。
 * [配信ダッシュボード](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}で各配信スループットをチェックして、配信コンテンツの効力（例：「フラッシュセール」の配信期間は数日ではなく数分にする必要がある）と合致していることを確認します。
 * ウェーブを使用する場合、次のウェーブがトリガーされる前に、各ウェーブが終了するのに十分な時間があることを検証します。
 * エラーの数と新しい[強制隔離](delivery-failures-quarantine.md)が他の配信と整合性が取れていることをチェックします。
@@ -122,7 +122,7 @@ Adobe Campaign Classic では、**配信品質の監視**&#x200B;は&#x200B;**[!
 
 **ハイブリッド／オンプレミスデプロイメント**&#x200B;での配信に関する問題が発生した場合は、特定のアクションを実行できます。
 
-* [配信品質の問題](../../production/using/performance-and-throughput-issues.md#deliverability_issues)
+* [配信品質の問題](../../production/using/performance-and-throughput-issues.md#deliverability-issues)
 * [画像の表示の問題](../../production/using/image-display-issues.md)
 * [配信パフォーマンスの問題](delivery-performance-troubleshooting.md)
 * [一時ファイルの問題](../../production/using/temporary-files.md) - *オンプレミスのお客様のみ*

@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: トランザクションメッセージテンプレートのテスト
+title: メッセージテンプレート
 description: トランザクションメッセージ内のシードアドレスを管理して、Adobe Campaign Classic でプレビューおよびテストする方法について説明します
 feature: Transactional Messaging, Message Center, Templates
 audience: message-center
@@ -26,12 +26,12 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '301'
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
+source-wordcount: '297'
 ht-degree: 100%
 ---
-# トランザクションメッセージテンプレートのテスト {#testing-message-templates}
+# メッセージテンプレート{#testing-message-templates}
 
 [メッセージテンプレート](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"}（Campaign v8 ドキュメント）の準備が整ったら、次の手順に従ってプレビューとテストを行います。
 

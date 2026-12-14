@@ -47,8 +47,8 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1113'
 ht-degree: 100%
 ---
@@ -134,7 +134,7 @@ Adobe Campaign を使用すると、メール、SMS、プッシュ通知、ダ�
 
 **再試行の設定**
 
-**ソフト**&#x200B;または&#x200B;**無視**&#x200B;のエラーによって一時的に配信できなかったメッセージは、自動再試行の対象となります。 配信エラーのタイプと理由については、[この節](delivery-failures-quarantine.md#delivery-failure-types-and-reasons)を参照してください。
+**ソフト**&#x200B;または&#x200B;**無視**&#x200B;のエラーによって一時的に配信できなかったメッセージは、自動再試行の対象となります。 配信エラーのタイプと理由については、[この節](delivery-failures-quarantine.md#understanding-delivery-failures)を参照してください。
 
 >[!IMPORTANT]
 >

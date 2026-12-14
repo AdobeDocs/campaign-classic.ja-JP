@@ -45,8 +45,8 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1473'
 ht-degree: 100%
 ---
@@ -144,7 +144,7 @@ Campaign **[!UICONTROL 配信ログの検証]**&#x200B;テーブルのバウン�
 >
 >Enhanced MTA は SMTP バウンスを選定し、その選定を Campaign バウンスの理由と選定にマッピングしたバウンスコードの形式で Campaign に返します。
 
-バウンスの選定について詳しくは、[この節](delivery-failures-quarantine.md#bounce-mail-qualification)を参照してください。
+バウンスの選定について詳しくは、[この節](delivery-failures-quarantine.md#bounce-mail-qualification-management)を参照してください。
 
 ### 配信
 
@@ -181,11 +181,11 @@ DKIM の詳細については、[アドビの配信品質のベストプラク�
 
 メール配信[ダッシュボード](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}の&#x200B;**[!UICONTROL 概要]**&#x200B;ビューでは、**[!UICONTROL 成功]**&#x200B;のパーセンテージは 100%から開始し、配信の[有効期間](communication-channels.md)を通してソフトバウンスとハードバウンスが Enhanced MTA から Campaign に返されるのにつれて、徐々に減少します。
 
-実際、すべてのメッセージは、Campaign から Enhanced MTA へ正常に中継されるとすぐに、[送信ログ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"}に&#x200B;**[!UICONTROL 送信済み]**&#x200B;として表示されます。 メッセージの[バウンス](delivery-failures-quarantine.md#delivery-failure-types-and-reasons)が Enhanced MTA からキャンペーンに返されるまで、メッセージのステータスは変わりません。
+実際、すべてのメッセージは、Campaign から Enhanced MTA へ正常に中継されるとすぐに、[送信ログ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"}に&#x200B;**[!UICONTROL 送信済み]**&#x200B;として表示されます。 メッセージの[バウンス](delivery-failures-quarantine.md#understanding-delivery-failures)が Enhanced MTA からキャンペーンに返されるまで、メッセージのステータスは変わりません。
 
 Enhanced MTA からハードバウンスメッセージが返されると、ステータスが&#x200B;**[!UICONTROL 送信済み]**&#x200B;から&#x200B;**[!UICONTROL 失敗]**&#x200B;に変わり、それに応じて&#x200B;**[!UICONTROL 成功]**&#x200B;のパーセンテージが減少します。
 
-ソフトバウンスメッセージが Enhanced MTA から返されると、引き続き&#x200B;**[!UICONTROL 送信済み]**&#x200B;と表示され、**[!UICONTROL 成功]**&#x200B;の割合はまだ更新されません。 ソフトバウンスメッセージは、配信の有効期間中ずっと[再試行](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure)されます。
+ソフトバウンスメッセージが Enhanced MTA から返されると、引き続き&#x200B;**[!UICONTROL 送信済み]**&#x200B;と表示され、**[!UICONTROL 成功]**&#x200B;の割合はまだ更新されません。 ソフトバウンスメッセージは、配信の有効期間中ずっと[再試行](communication-channels.md)されます。
 
 * 有効期間の終了前に再試行が成功した場合、メッセージのステータスは&#x200B;**[!UICONTROL 送信済み]**&#x200B;のままで、**[!UICONTROL 成功]**&#x200B;のパーセンテージは変わりません。
 

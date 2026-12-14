@@ -1,7 +1,7 @@
 ---
 product: campaign
-title: フォームの編集
-description: フォームの編集
+title: 入力フォーム
+description: フォームを編集
 feature: Configuration
 role: Developer
 exl-id: 24604dc9-f675-4e37-a848-f1911be84f3e
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
 ht-degree: 33%
 ---
 
-# フォームの編集{#editing-forms}
+# 入力フォーム{#editing-forms}
 
 マーケターやオペレーターは、入力フォームを使用してレコードを作成、変更、プレビューできます。 Forms：データを視覚的に表現
 

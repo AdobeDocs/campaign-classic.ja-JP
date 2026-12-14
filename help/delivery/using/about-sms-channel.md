@@ -49,11 +49,11 @@ SMS チャネルについて詳しくは、[Campaign v8 ドキュメント &#x20
 
 SMS配信&#x200B;**を作成して送信するための主な手順については、Campaign v8 ドキュメント**&#x200B;を参照してください。
 
-* [SMS配信の作成](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: SMS配信の作成方法を説明します。
-* [&#x200B; コンテンツを定義](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: SMS配信のコンテンツを定義およびパーソナライズする方法を説明します。
-* [Select the audience](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: SMS配信のオーディエンスを設定する方法を説明します。
-* [SMS プルーフを送信](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: SMS配信のプルーフを送信する方法を説明します。
-* [&#x200B; オーディエンスに送信](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: オーディエンスにSMS配信を送信する方法を説明します。
+* [SMS配信の作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: SMS配信の作成方法を説明します。
+* [&#x200B; コンテンツを定義](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: SMS配信のコンテンツを定義およびパーソナライズする方法を説明します。
+* [Select the audience](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: SMS配信のオーディエンスを設定する方法を説明します。
+* [SMS プルーフを送信](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: SMS配信のプルーフを送信する方法を説明します。
+* [&#x200B; オーディエンスに送信](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: オーディエンスにSMS配信を送信する方法を説明します。
 
 
 >[!TAB SMS チャネル設定]
@@ -62,9 +62,9 @@ Campaign v8 ドキュメント **でSMS チャネル**&#x200B;を設定する方
 
 * [SMS配信設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}: SMS配信の設定方法について説明します。
 * [SMPP外部アカウント設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}: SMPP外部アカウントの設定方法を説明します。
-* [SMPP接続の検証](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: SMPP接続の検証方法について説明します。
-* [&#x200B; ミッドソーシングインフラストラクチャ &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: ミッドソーシングインフラストラクチャでSMS配信を設定する方法について説明します。
-* [SMPP コネクタの説明](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}：配信でのSMPP コネクタの設定について説明します。
+* [SMPP接続の検証](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: SMPP接続の検証方法について説明します。
+* [&#x200B; ミッドソーシングインフラストラクチャ &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: ミッドソーシングインフラストラクチャでSMS配信を設定する方法について説明します。
+* [SMPP コネクタの説明](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}：配信でのSMPP コネクタの設定について説明します。
 
 
 >[!ENDTABS]

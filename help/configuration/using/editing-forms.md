@@ -43,9 +43,9 @@ ht-degree: 33%
 >
 >Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 入力フォームの作成、変更および検証方法については、Campaign v8 ドキュメントを参照してください。
 >
->[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Campaign v8 ドキュメントの入力フォーム {#v8-documentation}
 
-* [&#x200B; フォームの編集](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} （Campaign v8 ドキュメント）：フォームのタイプ、画像、シンプルまたはマルチページフォームの作成、ファクトリフォームの変更、フォームの検証。
+* [&#x200B; フォームの編集](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} （Campaign v8 ドキュメント）：フォームのタイプ、画像、シンプルまたはマルチページフォームの作成、ファクトリフォームの変更、フォームの検証。
 * [入力フォーム &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} （Campaign v8 ドキュメント）：入力フォームの構造、書式設定、コンテナおよびコントロール。

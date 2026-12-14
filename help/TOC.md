@@ -8,9 +8,9 @@ user-guide-description: Adobe Campaign Classic v7 に関する製品ドキュメ
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '1129'
+source-wordcount: '1014'
 ht-degree: 99%
 ---
 
@@ -47,8 +47,7 @@ ht-degree: 99%
     + ネイティブ認証（レガシー） {#native}
       + [オペレーターの作成と管理](platform/using/access-management-operators.md)
       + [グループの作成と管理](platform/using/access-management-groups.md)
-  + CRM コネクタ {#connectors}
-    + [CRM コネクタの基本を学ぶ](platform/using/crm-connectors.md)
+  + [CRM コネクタ](platform/using/crm-connectors.md)
 + インストールと設定 {#installing-campaign-classic}
   + アーキテクチャの原則 {#architecture-and-hosting-models}
     + [一般的なアーキテクチャ](installation/using/general-architecture.md)
@@ -107,7 +106,7 @@ ht-degree: 99%
   + Campaign への接続{#connect-to-campaign}
     + [クライアントコンソールのインストール](installation/using/installing-the-client-console.md)
     + Adobe ID を使用した接続 {#connecting-via-an-adobe-id}
-      + [&#x200B; [!DNL Adobe ID] について](integrations/using/about-adobe-id.md)
+      + [ [!DNL Adobe ID] について](integrations/using/about-adobe-id.md)
       + [Adobe [!DNL IMS] の設定](integrations/using/configuring-ims.md)
       + [Adobe [!DNL IMS] の実装](integrations/using/implementing-ims.md)
       + [IMS のトラブルシューティング](integrations/using/ims-troubleshooting.md)
@@ -244,8 +243,7 @@ ht-degree: 99%
     + [データスキーマの構造](configuration/using/structure-of-a-data-schema.md)
     + [スキーマの再生成](configuration/using/regenerating-schemas.md)
     + [スキーマエディションの例](configuration/using/examples-of-schemas-edition.md)
-  + 入力フォーム {#input-forms}
-    + [フォームを編集](configuration/using/editing-forms.md)
+  + [入力フォーム](configuration/using/editing-forms.md)
   + API {#api}
     + [Web サービスについて](configuration/using/about-web-services.md)
     + [Web サービスの呼び出し](configuration/using/web-service-calls.md)
@@ -257,8 +255,7 @@ ht-degree: 99%
   + ナビゲーション階層 {#navigation-hierarchy}
     + [エクスプローラー階層の設定](configuration/using/configuration.md)
     + [エクスプローラー階層の編集](configuration/using/edition.md)
-  + カスタム受信者テーブルの使用 {#use-a-custom-recipient-table}
-    + [カスタム受信者テーブルについて](configuration/using/about-custom-recipient-table.md)
+  + [カスタム受信者テーブルの使用](configuration/using/about-custom-recipient-table.md)
   + Web トラッキングの設定 {#setting-up-web-tracking}
     + [Web トラッキングについて](configuration/using/about-web-tracking.md)
     + [Web トラッキングモード](configuration/using/web-tracking-mode.md)
@@ -274,6 +271,7 @@ ht-degree: 99%
   + {hide-from-toc}[配信設定 - 非表示](delivery/using/delivery-settings.md)
   + [メールを送信](delivery/using/about-email-channel.md)
   + SMS を送信 {#sending-messages-on-mobiles}
+    + [SMS メッセージについて](delivery/using/about-sms-channel.md)
     + SMS チャネルの設定 {#sms-set-up}
       + [スタンドアロンインスタンスでの SMS の設定](delivery/using/sms-set-up.md)
       + [ミッドソーシングインフラストラクチャでの SMS の設定](delivery/using/sms-set-up-mid.md)
@@ -284,28 +282,10 @@ ht-degree: 99%
   + プッシュ通知の送信 {#sending-push-notifications}
     + {hide-from-toc}[トラブルシューティング - 非表示](delivery/using/push-troubleshooting.md)
   + [ダイレクトメールの送信](delivery/using/about-direct-mail-channel.md)
-  + 配信のパーソナライズ {#personalizing-deliveries}
-    + [パーソナライゼーションについて](delivery/using/about-personalization.md)
-  + シードアドレスを使用 {#using-seed-addresses}
-    + [ユースケース：基準に基づいたシードアドレスの選択](delivery/using/use-case-selecting-seed-addresses-on-criteria.md)
-    + [ユースケース：フィールド置換の設定](delivery/using/use-case-configuring-the-field-substitution.md)
-  + A/B テスト {#a-b-testing}
-    + [A/B テストの基本を学ぶ](delivery/using/get-started-a-b-testing.md)
-    + [A/B テストの設定](delivery/using/configuring-a-b-testing.md)
-    + ユースケース {#use-case}
-      + [このユースケースについて](delivery/using/a-b-testing-use-case.md)
-      + [ターゲティングワークフローの作成](delivery/using/a-b-testing-uc-targeting-workflow.md)
-      + [母集団サンプルの設定](delivery/using/a-b-testing-uc-population-samples.md)
-      + [配信テンプレートの作成](delivery/using/a-b-testing-uc-delivery-templates.md)
-      + [配信の設定](delivery/using/a-b-testing-uc-configuring-deliveries.md)
-      + [スクリプトの作成](delivery/using/a-b-testing-uc-script.md)
-      + [最終配信の定義](delivery/using/a-b-testing-uc-final-delivery.md)
-      + [ワークフローの開始](delivery/using/a-b-testing-uc-start-workflow.md)
-      + [結果の分析](delivery/using/a-b-testing-uc-analyzing.md)
-  + サービスと購読 {#subscriptions-and-referrals}
-    + [サービスと購読について](delivery/using/about-services-and-subscriptions.md)
-    + [購読の管理](delivery/using/managing-subscriptions.md)
-    + [バイラルおよびソーシャルマーケティング](delivery/using/viral-and-social-marketing.md)
+  + [配信のパーソナライズ](delivery/using/about-personalization.md)
+  + [シードアドレスを使用](delivery/using/about-seed-addresses.md)
+  + [A/B テスト](delivery/using/about-a-b-testing.md)
+  + [サービスと購読](delivery/using/about-services-and-subscriptions.md)
   + 配信の監視 {#monitoring-deliveries}
     + [配信パフォーマンスの監視](delivery/using/about-delivery-monitoring.md)
     + [メッセージのトラッキング](delivery/using/about-message-tracking.md)
@@ -316,29 +296,17 @@ ht-degree: 99%
     + [配信品質とは](delivery/using/about-deliverability.md)
     + [インボックスレンダリング](delivery/using/inbox-rendering.md)
     + [トラブルシューティング](delivery/using/deliverability-faq.md)
-  + コンテンツ管理モジュール {#content-management}
-    + [コンテンツ管理について](delivery/using/about-content-management.md)
-    + [コンテンツマネージャーのリソースと原則](delivery/using/content-manager-resources-and-principles.md)
-    + [ユースケース：コンテンツ管理の作成](delivery/using/use-case-creating-content-management.md)
-    + [データスキーマ](delivery/using/data-schemas.md)
-    + [入力フォーム](delivery/using/input-forms.md)
-    + [フォーマット設定](delivery/using/formatting.md)
-    + [公開テンプレート](delivery/using/publication-templates.md)
-    + [コンテンツテンプレートの使用](delivery/using/using-a-content-template.md)
-    + [コンテンツのエンリッチメント](delivery/using/enriching-content.md)
-    + [ワークフローによる自動化](delivery/using/automating-via-workflows.md)
+  + [コンテンツ管理モジュール](delivery/using/content-management-module.md)
 + トランザクションメッセージ {#transactional-messaging}
   + [トランザクションメッセージの基本を学ぶ](message-center/using/about-transactional-messaging.md)
   + トランザクションメッセージの設定 {#configure-transactional-messaging}
     + [トランザクションメッセージのアーキテクチャ](message-center/using/transactional-messaging-architecture.md)
     + [インスタンスの設定](message-center/using/configuring-instances.md)
     + [その他の設定](message-center/using/additional-configurations.md)
-  + メッセージテンプレート {#message-templates}
-    + [メッセージテンプレートをテスト](message-center/using/testing-message-templates.md)
+  + [メッセージテンプレート](message-center/using/testing-message-templates.md)
   + [ユースケース](message-center/using/transactional-email-with-attachments.md)
 + オファーの管理 {#managing-offers}
-  + インタラクションの基本を学ぶ {#interaction-overview}
-    + [インタラクションとオファー管理](interaction/using/interaction-and-offer-management.md)
+  + [インタラクションの基本を学ぶ](interaction/using/interaction-and-offer-management.md)
   + 詳細設定パラメーター {#advanced-parameters}
     + [詳細設定パラメーターの使用](interaction/using/using-advanced-parameters.md)
     + [追加データ](interaction/using/additional-data.md)
@@ -357,8 +325,7 @@ ht-degree: 99%
     + [Adobe Analytics Connector の基本を学ぶ](integrations/using/gs-aa.md)
     + [Adobe Analytics コネクタのプロビジョニング](integrations/using/adobe-analytics-provisioning.md)
   + [その他のv7統合の詳細](integrations/using/other-v7-specificities.md)
-+ ソーシャルメディアとの統合 {#integrating-with-social-media}
-  + [ソーシャルマーケティングについて](social/using/about-social-marketing.md)
++ [ソーシャルメディアとの統合](social/using/about-social-marketing.md)
 + テクニカルノート {#technotes}
   + [ハードウェアサイズについてのレコメンデーション](technotes/using/hardware-sizing.md)
   + [Enhanced MTA を使用した送信](delivery/using/sending-with-enhanced-mta.md)

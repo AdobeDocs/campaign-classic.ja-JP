@@ -1,7 +1,7 @@
 ---
 product: campaign
-title: フォームの編集
-description: フォームの編集
+title: 入力フォーム
+description: フォームを編集
 feature: Configuration
 role: Developer
 exl-id: 24604dc9-f675-4e37-a848-f1911be84f3e
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
 ht-degree: 33%
 ---
 
-# フォームの編集{#editing-forms}
+# 入力フォーム{#editing-forms}
 
 マーケターやオペレーターは、入力フォームを使用してレコードを作成、変更、プレビューできます。 Forms：データを視覚的に表現
 
@@ -43,9 +43,9 @@ ht-degree: 33%
 >
 >Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 入力フォームの作成、変更および検証方法については、Campaign v8 ドキュメントを参照してください。
 >
->[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Campaign v8 ドキュメントの入力フォーム {#v8-documentation}
 
-* [&#x200B; フォームの編集](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} （Campaign v8 ドキュメント）：フォームのタイプ、画像、シンプルまたはマルチページフォームの作成、ファクトリフォームの変更、フォームの検証。
-* [入力フォーム &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} （Campaign v8 ドキュメント）：入力フォームの構造、書式設定、コンテナおよびコントロール。
+* [ フォームの編集](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} （Campaign v8 ドキュメント）：フォームのタイプ、画像、シンプルまたはマルチページフォームの作成、ファクトリフォームの変更、フォームの検証。
+* [入力フォーム ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} （Campaign v8 ドキュメント）：入力フォームの構造、書式設定、コンテナおよびコントロール。

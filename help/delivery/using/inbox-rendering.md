@@ -2,7 +2,6 @@
 product: campaign
 title: Campaign での受信ボックスレンダリング
 description: メールのレンダリングを取り込み、専用レポートで使用可能にする方法を説明します。
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Inbox Rendering, Monitoring, Email Rendering
 role: User
 exl-id: a3294e70-ac96-4e51-865f-b969624528ce
@@ -44,10 +43,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '336'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '309'
+ht-degree: 98%
 ---
 # インボックスレンダリング{#inbox-rendering}
 
@@ -59,9 +58,7 @@ Adobe Campaign では、[Litmus](https://litmus.com/email-testing) の web ベ�
 >
 >[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target="_blank"}
 
-## 受信ボックスレンダリングの有効化 {#activating-inbox-rendering}
-
-[!BADGE オンプレミスおよびハイブリッド]{type=Caution url="https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/architecture-and-hosting-models/hosting-models-lp/hosting-models.html?lang=ja" tooltip="オンプレミスデプロイメントとハイブリッドデプロイメントにのみ適用されます"}
+## オンプレミスおよびハイブリッドアクティベーション {#on-premise-hybrid-activation}
 
 ホストクライアントおよびハイブリッドクライアントの場合、受信ボックスレンダリングはアドビのテクニカルサポートおよびコンサルタントがインスタンスに設定します。 詳しくは、アドビのアカウント担当者にお問い合わせください。
 

@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: ソーシャルマーケティングについて
+title: ソーシャルメディアとの統合
 description: Campaign を使用して Twitter 経由で顧客とやり取りする方法を説明します
 feature: Social Marketing
 audience: social
@@ -23,12 +23,12 @@ subfeature_v2:
     internal-label: Twitter integration
   - id: c35aa8ae-39a1-5077-a11b-97cb512e4004
     internal-label: Social Marketing
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '99'
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
+source-wordcount: '101'
 ht-degree: 100%
 ---
-# ソーシャルマーケティングについて{#about-social-marketing}
+# ソーシャルメディアとの統合{#about-social-marketing}
 
 ソーシャルネットワークを管理するために設計された&#x200B;**ソーシャルネットワーク管理**（ソーシャルマーケティング）アプリケーションを使用すると、X（旧 Twitter）を使用して顧客や見込み客とやり取りすることができます。
 

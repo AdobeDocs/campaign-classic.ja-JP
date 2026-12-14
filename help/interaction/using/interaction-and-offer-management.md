@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: インタラクションとオファー管理
+title: インタラクションの基本を学ぶ
 description: 実施要件ルールに基づいて、連絡先に最適なオファーを送信する方法を学ぶ
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -22,14 +22,12 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
-workflow-type: ht
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
 source-wordcount: '545'
 ht-degree: 100%
 ---
-# インタラクションとオファー管理{#interaction-and-offer-management}
-
-
+# インタラクションの基本を学ぶ{#interaction-and-offer-management}
 
 インタラクションを使用すると、特定の連絡先（顧客またはターゲット）とのインタラクション中に 1 つまたは複数の調整したオファーを提供して、リアルタイムで応答することができます。 オファーの例としては、簡単な連絡メッセージや、1 つまたは複数の製品やサービスに関する特別オファーなどがあります。
 

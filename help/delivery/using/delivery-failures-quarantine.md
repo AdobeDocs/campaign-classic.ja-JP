@@ -41,8 +41,8 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d7e5f68c0d2e0b94fd5cfdf2981bed29f33d9f62
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1797'
 ht-degree: 100%
 ---
@@ -57,7 +57,7 @@ ht-degree: 100%
 >
 >このページでは、ハイブリッドおよびオンプレミスのデプロイメントでのバウンスメールと強制隔離の管理に対する **Campaign Classic v7 固有の設定**&#x200B;について説明します。
 
-## 配信エラーについて
+## 配信エラーについて {#understanding-delivery-failures}
 
 配信エラーの一般的な概念、エラーのタイプ、トラブルシューティングのガイダンスについて詳しくは、[Campaign v8 配信エラーについてのドキュメント](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}を参照してください。
 
@@ -143,7 +143,7 @@ Adobe Campaign は、このメッセージをフィルター処理して変数�
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * 特定の識別標準や、**送信者 ID**、**DomainKeys**、**DKIM**、**S/MIME** などドメイン名をチェックするための暗号鍵をアクティブ化するかどうかを選択できます。
-* **SMTP リレー**&#x200B;パラメーターは、特定のドメインのリレーサーバーの IP アドレスおよびポートを設定できます。 詳しくは、[この節](../../installation/using/configuring-campaign-server.md#smtp-relay)を参照してください。
+* **SMTP リレー**&#x200B;パラメーターは、特定のドメインのリレーサーバーの IP アドレスおよびポートを設定できます。 詳しくは、[この節](../../installation/using/configuring-campaign-server.md)を参照してください。
 
 メッセージの差出人アドレスに「**[!UICONTROL ...が代理で送信]**」と表示される場合、Microsoft が提供する廃止された専用メール認証標準である **Sender ID** を使用してメールに署名しないようにしてください。 「**[!UICONTROL 送信者 ID]**」オプションが有効な場合は、対応するボックスのチェックマークを外し、[アドビカスタマーケア](https://helpx.adobe.com/jp/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html)に連絡します。 配信品質に影響はありません。
 

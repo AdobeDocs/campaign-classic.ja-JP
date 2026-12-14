@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: カスタム受信者テーブルについて
+title: カスタム受信者テーブルの使用
 description: カスタム受信者テーブルについて
 feature: Configuration, Custom Resources
 role: User, Developer
@@ -33,9 +33,9 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '374'
+source-wordcount: '375'
 ht-degree: 12%
 ---
 
@@ -47,16 +47,16 @@ Adobe Campaignには、すぐに使用できる関数とプロセスがリンク
 >
 >Campaign v7 から v8 への移行の一環として、Campaign Classic のドキュメントセットを効率化および再編成しました。 共通機能は、Campaign v8 ドキュメントセットでのみ使用できるようになりました。 このページでは、カスタム受信者テーブルの使用方法を説明するページを一覧表示します。
 >
->[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## Campaign v8 ドキュメントのカスタム受信者テーブルの使用 {#v8-documentation}
 
-* [&#x200B; カスタム受信者テーブルを使用する](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} （Campaign v8 ドキュメント）：原則、利点、推奨事項、制限事項。
-* [&#x200B; スキーマ特性](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} （Campaign v8 ドキュメント）：カスタム受信者テーブルに必要なスキーマ。
-* [&#x200B; ターゲットマッピング &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルとターゲットマッピングにリンクされたスキーマを作成します。
-* [&#x200B; インターフェイスの設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルを操作するようにコンソールを設定します。
-* [&#x200B; シードアドレス &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルでシードアドレスを使用します。
-* [&#x200B; フィルターの作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルの定義済みフィルターを作成します。
-* [&#x200B; ワークフローを使用してプロファイルリストを作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} （Campaign v8 ドキュメント）：ターゲティングワークフローを使用してリストを作成します。
-* [&#x200B; ワークフローの管理](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} （Campaign v8 ドキュメント）：ワークフローのベースはカスタムテーブルです。
-* [&#x200B; レポートの管理](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} （Campaign v8 ドキュメント）：デフォルトの受信者テーブルに依存するレポートを調整します。
+* [ カスタム受信者テーブルを使用する](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} （Campaign v8 ドキュメント）：原則、利点、推奨事項、制限事項。
+* [ スキーマ特性](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} （Campaign v8 ドキュメント）：カスタム受信者テーブルに必要なスキーマ。
+* [ ターゲットマッピング ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルとターゲットマッピングにリンクされたスキーマを作成します。
+* [ インターフェイスの設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルを操作するようにコンソールを設定します。
+* [ シードアドレス ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルでシードアドレスを使用します。
+* [ フィルターの作成](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} （Campaign v8 ドキュメント）：カスタムテーブルの定義済みフィルターを作成します。
+* [ ワークフローを使用してプロファイルリストを作成](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} （Campaign v8 ドキュメント）：ターゲティングワークフローを使用してリストを作成します。
+* [ ワークフローの管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} （Campaign v8 ドキュメント）：ワークフローのベースはカスタムテーブルです。
+* [ レポートの管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} （Campaign v8 ドキュメント）：デフォルトの受信者テーブルに依存するレポートを調整します。

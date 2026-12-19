@@ -122,7 +122,7 @@ ht-degree: 96%
 
 ## サービスの購読 {#subscribing-to-a-service}
 
-ほとんどの場合、受信者は専用のランディングページからニュースレターを購読します。詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}を参照してください。 一方で、フィルターを適用した受信者のプロファイルを、手動でサービス（ニュースレターやバイラルサービス）に購読登録することもできます。 手順は次のとおりです。
+ほとんどの場合、受信者は専用のランディングページからニュースレターを購読します。詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}を参照してください。 一方で、フィルターを適用した受信者のプロファイルを、手動でサービス（ニュースレターやバイラルサービス）に購読登録することもできます。 手順は次のとおりです。
 
 1. 購読登録する受信者を選択して、右クリックします。
 1. **[!UICONTROL アクション／サービスの購読選択...]** を選択します。
@@ -152,4 +152,4 @@ ht-degree: 96%
 
 >[!NOTE]
 >
->情報サービスの作成と設定について詳しくは、[このページ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}を参照してください。
+>情報サービスの作成と設定について詳しくは、[このページ](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}を参照してください。

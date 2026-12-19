@@ -39,31 +39,31 @@ ht-degree: 10%
 
 >[!TAB  コンテンツ管理ドキュメント ]
 
-コンテンツ管理モジュールについて詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}を参照してください。
+コンテンツ管理モジュールについて詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}を参照してください。
 
 
-[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
+[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
 
 
 >[!TAB  コンテンツデザイン ]
 
 コンテンツ **のデザイン方法については、Campaign v8 ドキュメント**&#x200B;を参照してください。
 
-* [&#x200B; コンテンツ マネージャーのリソースと原則](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}: モジュールのリソースと原則。
-* [&#x200B; キャンペーンでデータスキーマを使用](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}: コンテンツのデータスキーマを作成します。
-* [入力フォーム &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}: コンテンツの入力に使用する入力フォームを作成します。
-* [書式設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}: JavaScript テンプレートとXSL スタイルシートを使用してコンテンツを書式設定します。
-* [&#x200B; コンテンツをエンリッチ &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}: クエリとリンクされたテーブルを使用してコンテンツをエンリッチします。
+* [&#x200B; コンテンツ マネージャーのリソースと原則](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}: モジュールのリソースと原則。
+* [&#x200B; キャンペーンでデータスキーマを使用](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}: コンテンツのデータスキーマを作成します。
+* [入力フォーム &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}: コンテンツの入力に使用する入力フォームを作成します。
+* [書式設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}: JavaScript テンプレートとXSL スタイルシートを使用してコンテンツを書式設定します。
+* [&#x200B; コンテンツをエンリッチ &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}: クエリとリンクされたテーブルを使用してコンテンツをエンリッチします。
 
 
 >[!TAB  コンテンツ公開]
 
 コンテンツを公開して使用する方法については、Campaign v8 ドキュメント **を参照してください。**
 
-* [公開テンプレート &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}：公開テンプレートを作成します。
-* [&#x200B; コンテンツテンプレートを使用](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}: コンテンツテンプレートから配信を作成します。
-* [使用例：コンテンツ管理の作成](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}: コンテンツの分析から配信までのコンテンツ管理の作成。
-* [&#x200B; ワークフローを介した自動化](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}: ワークフローを使用したコンテンツの作成、編集、公開を自動化します。
+* [公開テンプレート &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}：公開テンプレートを作成します。
+* [&#x200B; コンテンツテンプレートを使用](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}: コンテンツテンプレートから配信を作成します。
+* [使用例：コンテンツ管理の作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}: コンテンツの分析から配信までのコンテンツ管理の作成。
+* [&#x200B; ワークフローを介した自動化](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}: ワークフローを使用したコンテンツの作成、編集、公開を自動化します。
 
 
 >[!ENDTABS]

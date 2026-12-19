@@ -39,32 +39,32 @@ A/B テストを実施すれば、配信の複数のバージョンを母集団�
 
 >[!TAB A/B テスト ドキュメント ]
 
-A/B テストについて詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}を参照してください。
+A/B テストについて詳しくは、[Campaign v8 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}を参照してください。
 
 
-[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
+[![画像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
 
 
 >[!TAB A/B テストの使用例：準備]
 
 A/B テストを設定してユースケース **を準備する方法については、Campaign v8 ドキュメント**&#x200B;を参照してください。
 
-* [A/B テストの設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}: A/B テストを設定します。
-* [この使用例について](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}：ターゲティングワークフローを使用して、2つのメール配信コンテンツを比較します。
-* [&#x200B; ターゲティングワークフローを作成](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}: ユースケースの手順1。
-* [母集団サンプルの設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}: ユースケースの手順2。
-* [配信テンプレートを作成](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}: ユースケースの手順3。
+* [A/B テストの設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}: A/B テストを設定します。
+* [この使用例について](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}：ターゲティングワークフローを使用して、2つのメール配信コンテンツを比較します。
+* [&#x200B; ターゲティングワークフローを作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}: ユースケースの手順1。
+* [母集団サンプルの設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}: ユースケースの手順2。
+* [配信テンプレートを作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}: ユースケースの手順3。
 
 
 >[!TAB A/B テストの使用例：送信と結果]
 
 Campaign v8 ドキュメント **のユースケース**&#x200B;を完成するには、次のページを参照してください。
 
-* [配信を設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}: ユースケースの手順4。
-* [&#x200B; スクリプトを作成](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}: ユースケースの手順5。
-* [最終配信を定義](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}: ユースケースのステップ 6。
-* [&#x200B; ワークフローを開始](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}: ユースケースのステップ 7。
-* [結果を分析](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}: ユースケースのステップ 8。
+* [配信を設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}: ユースケースの手順4。
+* [&#x200B; スクリプトを作成](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}: ユースケースの手順5。
+* [最終配信を定義](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}: ユースケースのステップ 6。
+* [&#x200B; ワークフローを開始](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}: ユースケースのステップ 7。
+* [結果を分析](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}: ユースケースのステップ 8。
 
 
 >[!ENDTABS]

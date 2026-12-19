@@ -158,7 +158,7 @@ ht-degree: 18%
   </tr> 
   <tr> 
    <td> Content Manager<br /> </td> 
-   <td> 定期的なニュースレターまたはweb サイトを作成し、メッセージを検証して公開します。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">詳細情報</a> <br /> </td> 
+   <td> 定期的なニュースレターまたはweb サイトを作成し、メッセージを検証して公開します。 <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">詳細情報</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

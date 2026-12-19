@@ -318,11 +318,11 @@ ht-degree: 3%
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDir</span> <br /> </td> 
-   <td> Adobe Campaign クライアントコンソールでの公開用のリソースの場所。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">この節</a>を参照してください。<br /> </td> 
+   <td> Adobe Campaign クライアントコンソールでの公開用のリソースの場所。 <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">この節</a>を参照してください。<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDirPreview</span> <br /> </td> 
-   <td> Adobe Campaign クライアントコンソールでプレビューするリソースの場所。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">この節</a>を参照してください。<br /> </td> 
+   <td> Adobe Campaign クライアントコンソールでプレビューするリソースの場所。 <a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">この節</a>を参照してください。<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -342,7 +342,7 @@ ht-degree: 3%
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> パブリケーションのルート フォルダー。<br /> HTMLとテキストによるコンテンツの生成について詳しくは、<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">この節</a>を参照してください。<br /> </td> 
+   <td> パブリケーションのルート フォルダー。<br /> HTMLとテキストによるコンテンツの生成について詳しくは、<a href="https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">この節</a>を参照してください。<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 

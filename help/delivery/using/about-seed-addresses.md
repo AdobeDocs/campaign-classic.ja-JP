@@ -49,8 +49,8 @@ ht-degree: 19%
 
 シードアドレス **の使用方法については、Campaign v8 ドキュメント**&#x200B;を参照してください。
 
-* [使用例：条件に基づいてシードアドレスを選択](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}：特定の選択条件に基づいてシードアドレスを選択します。
-* [使用例：フィールド置換を設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}：シードアドレスの空のフィールドに、受信者リストの値を入力します。
+* [使用例：条件に基づいてシードアドレスを選択](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}：特定の選択条件に基づいてシードアドレスを選択します。
+* [使用例：フィールド置換を設定](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}：シードアドレスの空のフィールドに、受信者リストの値を入力します。
 
 
 >[!ENDTABS]
